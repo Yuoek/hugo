@@ -8,6 +8,7 @@ series_order: 1
 <!-- mtoc-start -->
 
 * [安装](#安装)
+* [Termux Java 构建工具](#termux-java-构建工具)
 
 <!-- mtoc-end -->
 
@@ -29,3 +30,18 @@ curl https://start.spring.io/starter.zip \
 unzip spring-app.zip
 cd spring-app
 ```
+
+
+## Termux Java 构建工具
+
+maven
+```bash
+pkg install maven
+```
+
+gradle
+```bash
+pkg install gradle
+```
+
+

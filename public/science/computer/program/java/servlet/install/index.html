@@ -43,8 +43,8 @@
   <link
     type="text/css"
     rel="stylesheet"
-    href="/css/main.bundle.min.86ccd18ce06f651ab764e32738475f9d9b6833ceef47668cdcb77461a76baa0205a4e5964cef31732f632d12bea6af5550c4bc87ddd8dba99daca4d807249728.css"
-    integrity="sha512-hszRjOBvZRq3ZOMnOEdfnZtoM87vR2aM3Ld0YadrqgIFpOWWTO8xcy9jLRK&#43;pq9VUMS8h93Y26mdrKTYBySXKA==">
+    href="/css/main.bundle.min.0acfe1444d8eddcce3056fcfc366a915c963ff5004b0c798892802bd76883575ac1ebfe547f8dc3388a6faad299ffc7953547ca887e3f284bc414434bcb87d36.css"
+    integrity="sha512-Cs/hRE2O3czjBW/Pw2apFclj/1AEsMeYiSgCvXaINXWsHr/lR/jcM4im&#43;q0pn/x5U1R8qIfj8oS8QUQ0vLh9Ng==">
 
   
   
@@ -132,7 +132,7 @@
     
     
     "mainEntityOfPage": "true",
-    "wordCount": "200"
+    "wordCount": "385"
   }]
   </script>
 
@@ -787,12 +787,16 @@
   
   
   
+    
+  
 
   
   
     
   
 
+  
+    
   
 
   
@@ -814,6 +818,8 @@
 
   <div class="flex flex-row flex-wrap items-center">
     
+    
+      <time datetime="2026-09-24T00:00:00&#43;00:00">24 September 2026</time>
     
 
     
@@ -847,11 +853,47 @@
         
 
         <div class="article-content max-w-prose mb-20">
-          
-<h2 class="relative group">jdk 安装 
-    <div id="jdk-安装" class="anchor"></div>
+          <!-- mtoc-start -->
+<ul>
+<li><a
+  href="#ubuntu">Ubuntu</a>
+<ul>
+<li><a
+  href="#jdk-%e5%ae%89%e8%a3%85">jdk 安装</a></li>
+<li><a
+  href="#tomcat-%e4%b8%8b%e8%bd%bd">tomcat 下载</a></li>
+<li><a
+  href="#maven-%e5%ae%89%e8%a3%85">maven 安装</a></li>
+<li><a
+  href="#%e7%9b%ae%e5%bd%95%e5%88%9b%e5%bb%ba">目录创建</a></li>
+</ul>
+</li>
+<li><a
+  href="#termux">Termux</a>
+<ul>
+<li><a
+  href="#%e4%bd%bf%e7%94%a8-spring-boot-cli">使用 spring-boot-cli</a>
+<ul>
+<li><a
+  href="#%e5%88%9d%e5%a7%8b%e5%8c%96%e9%a1%b9%e7%9b%ae">初始化项目</a></li>
+</ul>
+</li>
+<li><a
+  href="#jdk--tomcat">jdk + tomcat</a></li>
+</ul>
+</li>
+</ul>
+<!-- mtoc-end -->
+
+<h2 class="relative group">Ubuntu 
+    <div id="ubuntu" class="anchor"></div>
     
 </h2>
+
+<h3 class="relative group">jdk 安装 
+    <div id="jdk-安装" class="anchor"></div>
+    
+</h3>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl"><span class="c1"># Ubuntu/Debian</span>
 </span></span><span class="line"><span class="cl">sudo apt update
 </span></span><span class="line"><span class="cl">sudo apt install openjdk
@@ -860,10 +902,10 @@
 </span></span><span class="line"><span class="cl">java -version
 </span></span><span class="line"><span class="cl">javac -version
 </span></span></code></pre></div>
-<h2 class="relative group">tomcat 下载 
+<h3 class="relative group">tomcat 下载 
     <div id="tomcat-下载" class="anchor"></div>
     
-</h2>
+</h3>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl"><span class="c1"># 下载tomcat9</span>
 </span></span><span class="line"><span class="cl">wget https://archive.apache.org/dist/tomcat/tomcat-9/v9.0.85/bin/apache-tomcat-9.0.85.tar.gz
 </span></span><span class="line"><span class="cl">
@@ -875,19 +917,19 @@
 </span></span><span class="line"><span class="cl"><span class="c1"># 给脚本执行权限</span>
 </span></span><span class="line"><span class="cl">sudo chmod +x /usr/local/tomcat9/bin/*.sh
 </span></span></code></pre></div>
-<h2 class="relative group">maven 安装 
+<h3 class="relative group">maven 安装 
     <div id="maven-安装" class="anchor"></div>
     
-</h2>
+</h3>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">sudo apt update
 </span></span><span class="line"><span class="cl">sudo apt install maven -y
 </span></span><span class="line"><span class="cl"><span class="c1"># 校验</span>
 </span></span><span class="line"><span class="cl">mvn -v
 </span></span></code></pre></div>
-<h2 class="relative group">目录创建 
+<h3 class="relative group">目录创建 
     <div id="目录创建" class="anchor"></div>
     
-</h2>
+</h3>
 <p>maven 创建 web 项目</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl"><span class="c1"># 生成webapp骨架项目</span>
 </span></span><span class="line"><span class="cl">mvn archetype:generate <span class="se">\
@@ -976,6 +1018,85 @@
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl"><span class="c1"># 将war复制到tomcat webapps目录</span>
 </span></span><span class="line"><span class="cl">sudo cp target/servlet-demo.war  ~/apache-tomcat-9.0.122/webapps/
 </span></span></code></pre></div>
+<h2 class="relative group">Termux 
+    <div id="termux" class="anchor"></div>
+    
+</h2>
+
+<h3 class="relative group">使用 spring-boot-cli 
+    <div id="使用-spring-boot-cli" class="anchor"></div>
+    
+</h3>
+<p>sdkman 下载</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">curl -s <span class="s2">&#34;https://get.sdkman.io&#34;</span> <span class="p">|</span> bash
+</span></span></code></pre></div><p>sdk 安装 spring-boot</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">sdk install sprintboot
+</span></span></code></pre></div><p>将 sdkman 配置写入 ~/.zshrc</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl"><span class="nb">source</span> ~/.sdkman/bin/sdkman-init.sh
+</span></span></code></pre></div><p>刷新 ~/.zshrc</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl"><span class="nb">source</span> ~/.zshrc
+</span></span></code></pre></div><p>sdkman-init 使用自身的 jdk，为了能使用 termux pkg 安装的 openjdk，要在 ~/.sdkman/candidates 新建 java 目录并软链接 openjdk</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">mkdir -p ~/.sdkman/candidates/java
+</span></span><span class="line"><span class="cl">ln -s /data/data/com.termux/files/usr/lib/jvm/java-21-openjdk ~/.sdkman/candidates/java/current
+</span></span></code></pre></div><p>这样 spring init 后则使用 termux 自身的 jdk。</p>
+
+<h4 class="relative group">初始化项目 
+    <div id="初始化项目" class="anchor"></div>
+    
+</h4>
+<p>使用 spring-boot-cli 初始化项目，默认使用 gradle 构建项目</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">spring init -dweb --build gradle --language kotlin kontlinYu
+</span></span></code></pre></div><ul>
+<li>&ndash;build：gradle/maven，构建工具的选择</li>
+<li>&ndash;language: java/groovy/kotlin，使用语言</li>
+</ul>
+
+<h3 class="relative group">jdk + tomcat 
+    <div id="jdk--tomcat" class="anchor"></div>
+    
+</h3>
+<p>下载 tomcat11</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">wget -c https://dlcdn.apache.org/tomcat/tomcat-11/tomcat-v11.0.27/bin/apache-tomcat-11.0.27.tar.gz
+</span></span></code></pre></div><p>解压</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">tar zxvf apache-tomcat-11.0.27
+</span></span></code></pre></div><p>启动</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">./apache-tomcat-11.0.27/bin/catalina.sh start
+</span></span></code></pre></div><p>关闭</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">./apache-tomcat-11.0.27/bin/catalina.sh stop
+</span></span></code></pre></div><p>新建项目</p>
+<p>文件目录如下，没有则使用一层层创建</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">apache-tomcat-11.0.27/webapps/ROOT/WEB-INF/classes/com/example/servlet/HelloServlet.java
+</span></span></code></pre></div><p>在 HelloServlet.java 写入</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-java" data-lang="java"><span class="line"><span class="cl"><span class="kn">package</span><span class="w"> </span><span class="nn">com.example.servlet</span><span class="p">;</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="kn">import</span><span class="w"> </span><span class="nn">jakarta.servlet.ServletException</span><span class="p">;</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="kn">import</span><span class="w"> </span><span class="nn">jakarta.servlet.annotation.WebServlet</span><span class="p">;</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="kn">import</span><span class="w"> </span><span class="nn">jakarta.servlet.http.HttpServlet</span><span class="p">;</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="kn">import</span><span class="w"> </span><span class="nn">jakarta.servlet.http.HttpServletRequest</span><span class="p">;</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="kn">import</span><span class="w"> </span><span class="nn">jakarta.servlet.http.HttpServletResponse</span><span class="p">;</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="kn">import</span><span class="w"> </span><span class="nn">java.io.IOException</span><span class="p">;</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="nd">@WebServlet</span><span class="p">(</span><span class="s">&#34;/hello&#34;</span><span class="p">)</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">HelloServlet</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">HttpServlet</span><span class="w"> </span><span class="p">{</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">  </span><span class="nd">@Override</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">  </span><span class="kd">protected</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">doGet</span><span class="p">(</span><span class="n">HttpServletRequest</span><span class="w"> </span><span class="n">req</span><span class="p">,</span><span class="w"> </span><span class="n">HttpServletResponse</span><span class="w"> </span><span class="n">resp</span><span class="p">)</span><span class="w"> </span><span class="kd">throws</span><span class="w"> </span><span class="n">ServletException</span><span class="p">,</span><span class="w"> </span><span class="n">IOException</span><span class="w"> </span><span class="p">{</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="n">resp</span><span class="p">.</span><span class="na">setContentType</span><span class="p">(</span><span class="s">&#34;text/html;charset=utf-8&#34;</span><span class="p">);</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="n">resp</span><span class="p">.</span><span class="na">getWriter</span><span class="p">().</span><span class="na">write</span><span class="p">(</span><span class="s">&#34;&lt;h1&gt; Termux + Tomcat11 &lt;/h1&gt;&#34;</span><span class="p">);</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">  </span><span class="p">}</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="p">}</span><span class="w">
+</span></span></span></code></pre></div><p>使用 javac 编译，其中当前路径位于 apache-tomcat-11.0.27 文件夹里</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">javac -encoding UTF-8 -cp <span class="s2">&#34;.:lib/servlet-api.jar&#34;</span> webapps/ROOT/WEB-INF/classes/com/example/servlet/HelloServlet.java
+</span></span></code></pre></div><p>打开 http://localhost:8080/hello 即可</p>
+<p><strong>注：</strong></p>
+<ul>
+<li>tomcat-11 文件夹里 lib/目录下有 servlet-api.jar</li>
+<li>tomcat-11/10 servlet 导入包为 jakarta</li>
+<li>tomcat-9 使用 javax 导入包</li>
+<li>jakartaEE 是 apache 开源，由 javaEE 捐献</li>
+<li>springboot2.x/3.x/4.x 分别适配 tomcat9/10/11</li>
+</ul>
+
           
           
           
@@ -1266,8 +1387,14 @@ html.dark body {
   
     
   
+    
   
-  <p> 17 篇文章 - 2.40k 字 </p>
+    
+  
+    
+  
+  
+  <p> 20 篇文章 - 2.78k 字 </p>
   <p><span id="site-runtime" style="font‑family:monospace;display:inline‑block;min‑width:22ch;text‑align:right;"></span>  </p>
 </div>
 

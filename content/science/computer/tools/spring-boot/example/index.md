@@ -11,6 +11,7 @@ date: 2026-09-01
   * [pom.xml](#pomxml)
 * [spring-cli](#spring-cli)
 * [html ](#html-)
+* [使用](#使用)
 
 <!-- mtoc-end -->
 
@@ -82,9 +83,18 @@ mvn spring-boot:run
 spring init --dependencies=web hello
 ```
 
+使用 gradle 构建，kotlin 语言
+```bash
+spring init -dweb,jpa --build grade --language kotlin kotlinYu
+```
+
 运行
 ```bash
 ./gradlew bootRun
+```
+或者使用本地 fradle
+```bash
+gradle bootRun
 ```
 
 生成 maven 项目并构建
@@ -134,3 +144,9 @@ public String index(){
 
 `删掉 @GetMapping 方法 和注释 @RestController 有取消注释使得检测到更改自动部署`
 
+
+## 使用
+
+优先使用 gradle 构建，java、groovy、kontlin 三者可以同时存在。
+
+spring-boot 自动配置，起步依赖，spring-boot-cli，和 Actuator。

@@ -14,6 +14,9 @@ series_order: 1
 * [安装](#安装)
 * [课堂安装配置 Hadood](#课堂安装配置-hadood)
 * [安装脚本](#安装脚本)
+* [Termux 安装](#termux-安装)
+  * [下载 hadoop](#下载-hadoop)
+  * [下载 hive](#下载-hive)
 
 <!-- mtoc-end -->
 
@@ -245,7 +248,6 @@ java -version
 ```bash
 echo -e '192.168.34.143 master\n192.168.47.176 slave1\n192.168.36.107 slave2' >> /etc/hosts
 
-
 echo 'tar -zxvf /home/software/jdk-8u212-linux-x64.tar.gz -C /home/java/'
 mkdir -p /home/java
 tar -zxvf /home/software/jdk-8u212-linux-x64.tar.gz -C /home/java/
@@ -263,3 +265,47 @@ scp -r /etc/profile root@slave2:/etc/
 
 java -version
 ```
+
+## Termux 安装
+
+### 下载 hadoop
+```
+wget https://dlcdn.apache.org/hadoop/common/hadoop-3.5.0/hadoop-3.5.0-aarch64.tar.gz
+```
+
+
+解压并移动
+```bash
+tar -zxvf hadoop-3.5.0-aarch64.tar.gz
+mv hadoop-3.5.0-aarch64 ~/.yu
+```
+
+配置变量
+```bash
+export HADOOP_HOME=$HOME/.yu/hadoop-3.5.0/
+export PATH=$PATH:$HADOOP_HOME/bin:$HADOOP_HOME/sbin
+export JAVA_HOME=/usr/lib/jvm/java-21-openjdk
+```
+
+刷新变量并运行 hadoop
+```bash
+source ~/.zshrc
+hadoop
+```
+
+### 下载 hive
+```bash
+aria2c -x 16 -s 16 https://archive.apache.org/dist/hive/hive-4.1.0/apache-hive-4.1.0-bin.tar.gz
+# 或
+wget -c https://archive.apache.org/dist/hive/hive-4.1.0/apache-hive-4.1.0-bin.tar.gz
+```
+
+
+配置变量
+```bash
+export HIVE_HOME=$HOME/.yu/apache-hive-4.1.0-bin/
+export PATH=$PATH:$HIVE_HOME/bin
+```
+
+
+

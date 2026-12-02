@@ -112,19 +112,19 @@
     />
   </url>
   <url>
-    <loc>http://localhost:8081/en/science/computer/</loc>
+    <loc>http://localhost:8081/en/science/mathematics/</loc>
     <lastmod>2026-08-04T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
     <xhtml:link
       rel="alternate"
       hreflang="zh-cn"
-      href="http://localhost:8081/science/computer/"
+      href="http://localhost:8081/science/mathematics/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="en"
-      href="http://localhost:8081/en/science/computer/"
+      href="http://localhost:8081/en/science/mathematics/"
     />
   </url>
   <url>
@@ -203,21 +203,6 @@
     />
   </url>
   <url>
-    <loc>http://localhost:8081/en/life/health/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-    <xhtml:link
-      rel="alternate"
-      hreflang="zh-cn"
-      href="http://localhost:8081/life/health/"
-    />
-    <xhtml:link
-      rel="alternate"
-      hreflang="en"
-      href="http://localhost:8081/en/life/health/"
-    />
-  </url>
-  <url>
     <loc>http://localhost:8081/en/other/tree/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -263,34 +248,19 @@
     />
   </url>
   <url>
-    <loc>http://localhost:8081/en/science/mathematics/</loc>
+    <loc>http://localhost:8081/en/science/computer/</loc>
     <lastmod>2026-08-04T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
     <xhtml:link
       rel="alternate"
       hreflang="zh-cn"
-      href="http://localhost:8081/science/mathematics/"
+      href="http://localhost:8081/science/computer/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="en"
-      href="http://localhost:8081/en/science/mathematics/"
-    />
-  </url>
-  <url>
-    <loc>http://localhost:8081/en/life/sport/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-    <xhtml:link
-      rel="alternate"
-      hreflang="zh-cn"
-      href="http://localhost:8081/life/sport/"
-    />
-    <xhtml:link
-      rel="alternate"
-      hreflang="en"
-      href="http://localhost:8081/en/life/sport/"
+      href="http://localhost:8081/en/science/computer/"
     />
   </url>
   <url>
@@ -324,6 +294,21 @@
     />
   </url>
   <url>
+    <loc>http://localhost:8081/en/art/paint/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link
+      rel="alternate"
+      hreflang="zh-cn"
+      href="http://localhost:8081/art/paint/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="http://localhost:8081/en/art/paint/"
+    />
+  </url>
+  <url>
     <loc>http://localhost:8081/en/science/physics/</loc>
     <lastmod>2026-08-04T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
@@ -340,81 +325,19 @@
     />
   </url>
   <url>
-    <loc>http://localhost:8081/en/life/diy/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-    <xhtml:link
-      rel="alternate"
-      hreflang="zh-cn"
-      href="http://localhost:8081/life/diy/"
-    />
-    <xhtml:link
-      rel="alternate"
-      hreflang="en"
-      href="http://localhost:8081/en/life/diy/"
-    />
-  </url>
-  <url>
-    <loc>http://localhost:8081/en/art/paint/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-    <xhtml:link
-      rel="alternate"
-      hreflang="zh-cn"
-      href="http://localhost:8081/art/paint/"
-    />
-    <xhtml:link
-      rel="alternate"
-      hreflang="en"
-      href="http://localhost:8081/en/art/paint/"
-    />
-  </url>
-  <url>
-    <loc>http://localhost:8081/en/art/poem/</loc>
-    <lastmod>2026-08-12T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-    <xhtml:link
-      rel="alternate"
-      hreflang="zh-cn"
-      href="http://localhost:8081/art/poem/"
-    />
-    <xhtml:link
-      rel="alternate"
-      hreflang="en"
-      href="http://localhost:8081/en/art/poem/"
-    />
-  </url>
-  <url>
-    <loc>http://localhost:8081/en/science/chemistry/</loc>
+    <loc>http://localhost:8081/en/science/philosophy/</loc>
     <lastmod>2026-08-04T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
     <xhtml:link
       rel="alternate"
       hreflang="zh-cn"
-      href="http://localhost:8081/science/chemistry/"
+      href="http://localhost:8081/science/philosophy/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="en"
-      href="http://localhost:8081/en/science/chemistry/"
-    />
-  </url>
-  <url>
-    <loc>http://localhost:8081/en/science/biology/</loc>
-    <lastmod>2026-08-04T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-    <xhtml:link
-      rel="alternate"
-      hreflang="zh-cn"
-      href="http://localhost:8081/science/biology/"
-    />
-    <xhtml:link
-      rel="alternate"
-      hreflang="en"
-      href="http://localhost:8081/en/science/biology/"
+      href="http://localhost:8081/en/science/philosophy/"
     />
   </url>
   <url>
@@ -433,23 +356,8 @@
     />
   </url>
   <url>
-    <loc>http://localhost:8081/en/science/astronomy/</loc>
-    <lastmod>2026-08-04T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-    <xhtml:link
-      rel="alternate"
-      hreflang="zh-cn"
-      href="http://localhost:8081/science/astronomy/"
-    />
-    <xhtml:link
-      rel="alternate"
-      hreflang="en"
-      href="http://localhost:8081/en/science/astronomy/"
-    />
-  </url>
-  <url>
     <loc>http://localhost:8081/en/art/literature/</loc>
+    <lastmod>2026-08-12T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
     <xhtml:link
@@ -461,99 +369,6 @@
       rel="alternate"
       hreflang="en"
       href="http://localhost:8081/en/art/literature/"
-    />
-  </url>
-  <url>
-    <loc>http://localhost:8081/en/science/geography/</loc>
-    <lastmod>2026-08-04T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-    <xhtml:link
-      rel="alternate"
-      hreflang="zh-cn"
-      href="http://localhost:8081/science/geography/"
-    />
-    <xhtml:link
-      rel="alternate"
-      hreflang="en"
-      href="http://localhost:8081/en/science/geography/"
-    />
-  </url>
-  <url>
-    <loc>http://localhost:8081/en/art/dance/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-    <xhtml:link
-      rel="alternate"
-      hreflang="zh-cn"
-      href="http://localhost:8081/art/dance/"
-    />
-    <xhtml:link
-      rel="alternate"
-      hreflang="en"
-      href="http://localhost:8081/en/art/dance/"
-    />
-  </url>
-  <url>
-    <loc>http://localhost:8081/en/science/social/</loc>
-    <lastmod>2026-08-04T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-    <xhtml:link
-      rel="alternate"
-      hreflang="zh-cn"
-      href="http://localhost:8081/science/social/"
-    />
-    <xhtml:link
-      rel="alternate"
-      hreflang="en"
-      href="http://localhost:8081/en/science/social/"
-    />
-  </url>
-  <url>
-    <loc>http://localhost:8081/en/art/sculpture/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-    <xhtml:link
-      rel="alternate"
-      hreflang="zh-cn"
-      href="http://localhost:8081/art/sculpture/"
-    />
-    <xhtml:link
-      rel="alternate"
-      hreflang="en"
-      href="http://localhost:8081/en/art/sculpture/"
-    />
-  </url>
-  <url>
-    <loc>http://localhost:8081/en/science/economics/</loc>
-    <lastmod>2026-08-04T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-    <xhtml:link
-      rel="alternate"
-      hreflang="zh-cn"
-      href="http://localhost:8081/science/economics/"
-    />
-    <xhtml:link
-      rel="alternate"
-      hreflang="en"
-      href="http://localhost:8081/en/science/economics/"
-    />
-  </url>
-  <url>
-    <loc>http://localhost:8081/en/art/photograph/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-    <xhtml:link
-      rel="alternate"
-      hreflang="zh-cn"
-      href="http://localhost:8081/art/photograph/"
-    />
-    <xhtml:link
-      rel="alternate"
-      hreflang="en"
-      href="http://localhost:8081/en/art/photograph/"
     />
   </url>
   <url>
@@ -603,35 +418,19 @@
     />
   </url>
   <url>
-    <loc>http://localhost:8081/en/science/psychology/</loc>
-    <lastmod>2026-08-04T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-    <xhtml:link
-      rel="alternate"
-      hreflang="zh-cn"
-      href="http://localhost:8081/science/psychology/"
-    />
-    <xhtml:link
-      rel="alternate"
-      hreflang="en"
-      href="http://localhost:8081/en/science/psychology/"
-    />
-  </url>
-  <url>
-    <loc>http://localhost:8081/en/art/poem/poets/pabloneruda/i-like-for-you-to-be-still/</loc>
+    <loc>http://localhost:8081/en/art/literature/poets/pabloneruda/i-like-for-you-to-be-still/</loc>
     <lastmod>2026-08-12T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
     <xhtml:link
       rel="alternate"
       hreflang="zh-cn"
-      href="http://localhost:8081/art/poem/poets/pabloneruda/i-like-for-you-to-be-still/"
+      href="http://localhost:8081/art/literature/poets/pabloneruda/i-like-for-you-to-be-still/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="en"
-      href="http://localhost:8081/en/art/poem/poets/pabloneruda/i-like-for-you-to-be-still/"
+      href="http://localhost:8081/en/art/literature/poets/pabloneruda/i-like-for-you-to-be-still/"
     />
   </url>
   <url>
@@ -651,22 +450,6 @@
     />
   </url>
   <url>
-    <loc>http://localhost:8081/en/science/medicine/</loc>
-    <lastmod>2026-08-04T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-    <xhtml:link
-      rel="alternate"
-      hreflang="zh-cn"
-      href="http://localhost:8081/science/medicine/"
-    />
-    <xhtml:link
-      rel="alternate"
-      hreflang="en"
-      href="http://localhost:8081/en/science/medicine/"
-    />
-  </url>
-  <url>
     <loc>http://localhost:8081/en/science/computer/project/</loc>
     <lastmod>2026-08-04T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
@@ -680,22 +463,6 @@
       rel="alternate"
       hreflang="en"
       href="http://localhost:8081/en/science/computer/project/"
-    />
-  </url>
-  <url>
-    <loc>http://localhost:8081/en/science/philosophy/</loc>
-    <lastmod>2026-08-04T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-    <xhtml:link
-      rel="alternate"
-      hreflang="zh-cn"
-      href="http://localhost:8081/science/philosophy/"
-    />
-    <xhtml:link
-      rel="alternate"
-      hreflang="en"
-      href="http://localhost:8081/en/science/philosophy/"
     />
   </url>
   <url>

@@ -3,8 +3,50 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
   <url>
-    <loc>http://localhost:8081/life/wechat/light/</loc>
+    <loc>http://localhost:8081/science/computer/algorithm/luogu/start/ge-shi/</loc>
+    <lastmod>2026-12-01T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:8081/day/dayfilm/everyday/</loc>
+    <lastmod>2026-11-08T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:8081/day/daypoetry/everyday/</loc>
+    <lastmod>2026-11-08T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:8081/day/daypaint/everyday/</loc>
+    <lastmod>2026-11-08T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:8081/day/dayquote/everyday/</loc>
+    <lastmod>2026-11-08T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:8081/day/daymusic/everyday/</loc>
+    <lastmod>2026-11-08T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:8081/life/yuoek/wechat/light/</loc>
     <lastmod>2026-09-09T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0001-0099/</loc>
+    <lastmod>2026-09-06T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
@@ -59,21 +101,6 @@
     />
   </url>
   <url>
-    <loc>http://localhost:8081/day/dayfilm/everyday/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/day/daypoetry/everyday/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/day/daypaint/everyday/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>http://localhost:8081/art/music/songlist/collect/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -89,17 +116,7 @@
     />
   </url>
   <url>
-    <loc>http://localhost:8081/day/dayquote/everyday/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/day/daymusic/everyday/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/life/wechat/day/</loc>
+    <loc>http://localhost:8081/life/yuoek/wechat/day/</loc>
     <lastmod>2026-09-09T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -138,7 +155,7 @@
     />
   </url>
   <url>
-    <loc>http://localhost:8081/life/wechat/love/</loc>
+    <loc>http://localhost:8081/life/yuoek/wechat/love/</loc>
     <lastmod>2026-09-09T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -150,7 +167,7 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:8081/life/wechat/other/</loc>
+    <loc>http://localhost:8081/life/yuoek/wechat/other/</loc>
     <lastmod>2026-09-09T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -256,7 +273,7 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:8081/art/poem/poets/</loc>
+    <loc>http://localhost:8081/art/literature/poets/</loc>
     <lastmod>2026-08-12T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -290,19 +307,19 @@
     />
   </url>
   <url>
-    <loc>http://localhost:8081/science/computer/</loc>
+    <loc>http://localhost:8081/science/mathematics/</loc>
     <lastmod>2026-08-04T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
     <xhtml:link
       rel="alternate"
       hreflang="en"
-      href="http://localhost:8081/en/science/computer/"
+      href="http://localhost:8081/en/science/mathematics/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="zh-cn"
-      href="http://localhost:8081/science/computer/"
+      href="http://localhost:8081/science/mathematics/"
     />
   </url>
   <url>
@@ -371,25 +388,16 @@
     />
   </url>
   <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0001-0099/0010-regular-expression-matching/</loc>
-    <lastmod>2026-08-13T00:00:00+00:00</lastmod>
+    <loc>http://localhost:8081/science/computer/algorithm/luogu/start/</loc>
+    <lastmod>2026-12-01T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:8081/life/health/</loc>
+    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0001-0099/0010-regular-expression-matching/</loc>
+    <lastmod>2026-08-13T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
-    <xhtml:link
-      rel="alternate"
-      hreflang="en"
-      href="http://localhost:8081/en/life/health/"
-    />
-    <xhtml:link
-      rel="alternate"
-      hreflang="zh-cn"
-      href="http://localhost:8081/life/health/"
-    />
   </url>
   <url>
     <loc>http://localhost:8081/art/music/songlist/instrumental/</loc>
@@ -506,41 +514,32 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0001-0099/0020-valid-parentheses/</loc>
-    <lastmod>2026-08-13T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/mathematics/</loc>
+    <loc>http://localhost:8081/science/computer/</loc>
     <lastmod>2026-08-04T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
     <xhtml:link
       rel="alternate"
       hreflang="en"
-      href="http://localhost:8081/en/science/mathematics/"
+      href="http://localhost:8081/en/science/computer/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="zh-cn"
-      href="http://localhost:8081/science/mathematics/"
+      href="http://localhost:8081/science/computer/"
     />
   </url>
   <url>
-    <loc>http://localhost:8081/life/sport/</loc>
+    <loc>http://localhost:8081/science/computer/algorithm/luogu/</loc>
+    <lastmod>2026-12-01T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
-    <xhtml:link
-      rel="alternate"
-      hreflang="en"
-      href="http://localhost:8081/en/life/sport/"
-    />
-    <xhtml:link
-      rel="alternate"
-      hreflang="zh-cn"
-      href="http://localhost:8081/life/sport/"
-    />
+  </url>
+  <url>
+    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0001-0099/0020-valid-parentheses/</loc>
+    <lastmod>2026-08-13T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>http://localhost:8081/art/music/</loc>
@@ -634,37 +633,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:8081/science/physics/</loc>
-    <lastmod>2026-08-04T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-    <xhtml:link
-      rel="alternate"
-      hreflang="en"
-      href="http://localhost:8081/en/science/physics/"
-    />
-    <xhtml:link
-      rel="alternate"
-      hreflang="zh-cn"
-      href="http://localhost:8081/science/physics/"
-    />
-  </url>
-  <url>
-    <loc>http://localhost:8081/life/diy/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-    <xhtml:link
-      rel="alternate"
-      hreflang="en"
-      href="http://localhost:8081/en/life/diy/"
-    />
-    <xhtml:link
-      rel="alternate"
-      hreflang="zh-cn"
-      href="http://localhost:8081/life/diy/"
-    />
-  </url>
-  <url>
     <loc>http://localhost:8081/art/paint/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -734,42 +702,26 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0001-0099/0040-combination-sum-ii/</loc>
-    <lastmod>2026-08-15T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/art/poem/</loc>
-    <lastmod>2026-08-12T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-    <xhtml:link
-      rel="alternate"
-      hreflang="en"
-      href="http://localhost:8081/en/art/poem/"
-    />
-    <xhtml:link
-      rel="alternate"
-      hreflang="zh-cn"
-      href="http://localhost:8081/art/poem/"
-    />
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/chemistry/</loc>
+    <loc>http://localhost:8081/science/physics/</loc>
     <lastmod>2026-08-04T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
     <xhtml:link
       rel="alternate"
       hreflang="en"
-      href="http://localhost:8081/en/science/chemistry/"
+      href="http://localhost:8081/en/science/physics/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="zh-cn"
-      href="http://localhost:8081/science/chemistry/"
+      href="http://localhost:8081/science/physics/"
     />
+  </url>
+  <url>
+    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0001-0099/0040-combination-sum-ii/</loc>
+    <lastmod>2026-08-15T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>http://localhost:8081/science/computer/algorithm/leetcode/0001-0099/0041-first-missing-positive/</loc>
@@ -826,26 +778,26 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0001-0099/0050-powx/</loc>
-    <lastmod>2026-08-15T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/biology/</loc>
+    <loc>http://localhost:8081/science/philosophy/</loc>
     <lastmod>2026-08-04T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
     <xhtml:link
       rel="alternate"
       hreflang="en"
-      href="http://localhost:8081/en/science/biology/"
+      href="http://localhost:8081/en/science/philosophy/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="zh-cn"
-      href="http://localhost:8081/science/biology/"
+      href="http://localhost:8081/science/philosophy/"
     />
+  </url>
+  <url>
+    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0001-0099/0050-powx/</loc>
+    <lastmod>2026-08-15T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>http://localhost:8081/art/literature/quote/</loc>
@@ -923,23 +875,8 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:8081/science/astronomy/</loc>
-    <lastmod>2026-08-04T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-    <xhtml:link
-      rel="alternate"
-      hreflang="en"
-      href="http://localhost:8081/en/science/astronomy/"
-    />
-    <xhtml:link
-      rel="alternate"
-      hreflang="zh-cn"
-      href="http://localhost:8081/science/astronomy/"
-    />
-  </url>
-  <url>
     <loc>http://localhost:8081/art/literature/</loc>
+    <lastmod>2026-08-12T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
     <xhtml:link
@@ -1014,37 +951,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:8081/science/geography/</loc>
-    <lastmod>2026-08-04T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-    <xhtml:link
-      rel="alternate"
-      hreflang="en"
-      href="http://localhost:8081/en/science/geography/"
-    />
-    <xhtml:link
-      rel="alternate"
-      hreflang="zh-cn"
-      href="http://localhost:8081/science/geography/"
-    />
-  </url>
-  <url>
-    <loc>http://localhost:8081/art/dance/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-    <xhtml:link
-      rel="alternate"
-      hreflang="en"
-      href="http://localhost:8081/en/art/dance/"
-    />
-    <xhtml:link
-      rel="alternate"
-      hreflang="zh-cn"
-      href="http://localhost:8081/art/dance/"
-    />
-  </url>
-  <url>
     <loc>http://localhost:8081/science/computer/algorithm/leetcode/0001-0099/0071-simplify-path/</loc>
     <lastmod>2026-08-16T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
@@ -1105,37 +1011,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:8081/science/social/</loc>
-    <lastmod>2026-08-04T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-    <xhtml:link
-      rel="alternate"
-      hreflang="en"
-      href="http://localhost:8081/en/science/social/"
-    />
-    <xhtml:link
-      rel="alternate"
-      hreflang="zh-cn"
-      href="http://localhost:8081/science/social/"
-    />
-  </url>
-  <url>
-    <loc>http://localhost:8081/art/sculpture/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-    <xhtml:link
-      rel="alternate"
-      hreflang="en"
-      href="http://localhost:8081/en/art/sculpture/"
-    />
-    <xhtml:link
-      rel="alternate"
-      hreflang="zh-cn"
-      href="http://localhost:8081/art/sculpture/"
-    />
-  </url>
-  <url>
     <loc>http://localhost:8081/science/computer/algorithm/leetcode/0001-0099/0081-search-in-rotated-sorted-array-ii/</loc>
     <lastmod>2026-08-17T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
@@ -1194,37 +1069,6 @@
     <lastmod>2026-08-17T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/economics/</loc>
-    <lastmod>2026-08-04T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-    <xhtml:link
-      rel="alternate"
-      hreflang="en"
-      href="http://localhost:8081/en/science/economics/"
-    />
-    <xhtml:link
-      rel="alternate"
-      hreflang="zh-cn"
-      href="http://localhost:8081/science/economics/"
-    />
-  </url>
-  <url>
-    <loc>http://localhost:8081/art/photograph/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-    <xhtml:link
-      rel="alternate"
-      hreflang="en"
-      href="http://localhost:8081/en/art/photograph/"
-    />
-    <xhtml:link
-      rel="alternate"
-      hreflang="zh-cn"
-      href="http://localhost:8081/art/photograph/"
-    />
   </url>
   <url>
     <loc>http://localhost:8081/science/computer/algorithm/leetcode/0001-0099/0091-decode-ways/</loc>
@@ -1327,36 +1171,32 @@
     />
   </url>
   <url>
-    <loc>http://localhost:8081/science/psychology/</loc>
-    <lastmod>2026-08-04T00:00:00+00:00</lastmod>
+    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0100-0199/</loc>
+    <lastmod>2026-09-06T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
-    <xhtml:link
-      rel="alternate"
-      hreflang="en"
-      href="http://localhost:8081/en/science/psychology/"
-    />
-    <xhtml:link
-      rel="alternate"
-      hreflang="zh-cn"
-      href="http://localhost:8081/science/psychology/"
-    />
   </url>
   <url>
-    <loc>http://localhost:8081/art/poem/poets/pabloneruda/i-like-for-you-to-be-still/</loc>
+    <loc>http://localhost:8081/art/literature/poets/pabloneruda/i-like-for-you-to-be-still/</loc>
     <lastmod>2026-08-12T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
     <xhtml:link
       rel="alternate"
       hreflang="en"
-      href="http://localhost:8081/en/art/poem/poets/pabloneruda/i-like-for-you-to-be-still/"
+      href="http://localhost:8081/en/art/literature/poets/pabloneruda/i-like-for-you-to-be-still/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="zh-cn"
-      href="http://localhost:8081/art/poem/poets/pabloneruda/i-like-for-you-to-be-still/"
+      href="http://localhost:8081/art/literature/poets/pabloneruda/i-like-for-you-to-be-still/"
     />
+  </url>
+  <url>
+    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0300-0399/</loc>
+    <lastmod>2026-10-05T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>http://localhost:8081/science/computer/program/</loc>
@@ -1376,7 +1216,7 @@
   </url>
   <url>
     <loc>http://localhost:8081/science/computer/algorithm/</loc>
-    <lastmod>2026-10-05T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-01T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1397,22 +1237,6 @@
     />
   </url>
   <url>
-    <loc>http://localhost:8081/science/medicine/</loc>
-    <lastmod>2026-08-04T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-    <xhtml:link
-      rel="alternate"
-      hreflang="en"
-      href="http://localhost:8081/en/science/medicine/"
-    />
-    <xhtml:link
-      rel="alternate"
-      hreflang="zh-cn"
-      href="http://localhost:8081/science/medicine/"
-    />
-  </url>
-  <url>
     <loc>http://localhost:8081/science/computer/projectyu/</loc>
     <lastmod>2026-08-04T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
@@ -1429,23 +1253,7 @@
     />
   </url>
   <url>
-    <loc>http://localhost:8081/science/philosophy/</loc>
-    <lastmod>2026-08-04T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-    <xhtml:link
-      rel="alternate"
-      hreflang="en"
-      href="http://localhost:8081/en/science/philosophy/"
-    />
-    <xhtml:link
-      rel="alternate"
-      hreflang="zh-cn"
-      href="http://localhost:8081/science/philosophy/"
-    />
-  </url>
-  <url>
-    <loc>http://localhost:8081/art/poem/poets/pabloneruda/</loc>
+    <loc>http://localhost:8081/art/literature/poets/pabloneruda/</loc>
     <lastmod>2026-08-12T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -1483,20 +1291,152 @@
     />
   </url>
   <url>
-    <loc>http://localhost:8081/science/computer/tools/scenedetect/install/</loc>
+    <loc>http://localhost:8081/science/computer/projectyu/ros/ros200i/</loc>
+    <lastmod>2026-11-27T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:8081/science/computer/projectyu/ros/</loc>
+    <lastmod>2026-11-27T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:8081/science/computer/projectyu/ros/ros200i/cam/</loc>
+    <lastmod>2026-11-27T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:8081/science/computer/tools/termux/pip/</loc>
+    <lastmod>2026-11-15T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:8081/science/computer/tools/termux/pip/scikit-learn/</loc>
+    <lastmod>2026-11-15T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:8081/life/yuoek/dairy/2026/11/</loc>
+    <lastmod>2026-11-08T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:8081/science/computer/tools/android/</loc>
+    <lastmod>2026-10-24T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:8081/science/computer/tools/android/install/instal/</loc>
+    <lastmod>2026-10-24T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:8081/science/computer/tools/docker/</loc>
+    <lastmod>2026-10-16T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:8081/science/computer/tools/gradle/install/</loc>
+    <lastmod>2026-10-16T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:8081/science/computer/tools/gradle/</loc>
+    <lastmod>2026-10-16T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:8081/science/computer/tools/ai-learn/langchain/</loc>
+    <lastmod>2026-10-16T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:8081/science/computer/tools/package/</loc>
+    <lastmod>2026-10-16T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:8081/science/computer/tools/package/pypi/</loc>
+    <lastmod>2026-10-16T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:8081/science/computer/tools/ai-learn/langchain/install/</loc>
+    <lastmod>2026-10-16T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:8081/science/computer/tools/tomcat/</loc>
+    <lastmod>2026-10-15T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:8081/science/computer/tools/docker/install/</loc>
+    <lastmod>2026-10-15T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:8081/science/computer/tools/tomcat/install/</loc>
+    <lastmod>2026-10-15T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:8081/science/computer/tools/hadoop/hive/</loc>
+    <lastmod>2026-10-14T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:8081/science/computer/tools/mariadb/</loc>
+    <lastmod>2026-10-14T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:8081/science/computer/tools/mariadb/install/</loc>
+    <lastmod>2026-10-14T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:8081/science/computer/tools/mariadb/example/</loc>
+    <lastmod>2026-10-14T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:8081/life/yuoek/dairy/2026/10/</loc>
+    <lastmod>2026-10-13T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:8081/science/computer/tools/package/pypi/scenedetect/install/</loc>
     <lastmod>2026-10-08T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:8081/science/computer/tools/scenedetect/</loc>
+    <loc>http://localhost:8081/science/computer/tools/package/pypi/scenedetect/</loc>
     <lastmod>2026-10-08T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0300-0399/</loc>
-    <lastmod>2026-10-05T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
@@ -3137,26 +3077,20 @@
     />
   </url>
   <url>
-    <loc>http://localhost:8081/life/wechat/other/mu-ban/</loc>
+    <loc>http://localhost:8081/life/yuoek/wechat/other/mu-ban/</loc>
     <lastmod>2026-09-09T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:8081/life/wechat/</loc>
+    <loc>http://localhost:8081/life/yuoek/wechat/</loc>
     <lastmod>2026-09-09T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:8081/life/wechat/other/xin-pian-zhang/</loc>
+    <loc>http://localhost:8081/life/yuoek/wechat/other/xin-pian-zhang/</loc>
     <lastmod>2026-09-09T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/</loc>
-    <lastmod>2026-09-08T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
@@ -3175,18 +3109,6 @@
       hreflang="zh-cn"
       href="http://localhost:8081/science/computer/algorithm/leetcode/0100-0199/0196.delete-duplicate-emails/"
     />
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0001-0099/</loc>
-    <lastmod>2026-09-06T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0100-0199/</loc>
-    <lastmod>2026-09-06T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
   </url>
   <url>
     <loc>http://localhost:8081/science/computer/algorithm/leetcode/0100-0199/0180.consecutive-numbers/</loc>
@@ -4861,19 +4783,19 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:8081/science/computer/tools/tensorflow/</loc>
+    <loc>http://localhost:8081/science/computer/tools/package/pypi/tensorflow/</loc>
     <lastmod>2026-09-02T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:8081/science/computer/tools/tensorflow/install/</loc>
+    <loc>http://localhost:8081/science/computer/tools/package/pypi/tensorflow/install/</loc>
     <lastmod>2026-09-02T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:8081/science/computer/tools/tensorflow/top/</loc>
+    <loc>http://localhost:8081/science/computer/tools/package/pypi/tensorflow/top/</loc>
     <lastmod>2026-09-02T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -5012,6 +4934,12 @@
   </url>
   <url>
     <loc>http://localhost:8081/science/computer/program/javascript/toc/</loc>
+    <lastmod>2026-08-30T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:8081/science/computer/tools/hadoop/hive/install/</loc>
     <lastmod>2026-08-30T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -5731,22 +5659,6 @@
     />
   </url>
   <url>
-    <loc>http://localhost:8081/day/daypoetry/</loc>
-    <lastmod>2025-08-26T22:54:11+08:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-    <xhtml:link
-      rel="alternate"
-      hreflang="en"
-      href="http://localhost:8081/en/day/daypoetry/"
-    />
-    <xhtml:link
-      rel="alternate"
-      hreflang="zh-cn"
-      href="http://localhost:8081/day/daypoetry/"
-    />
-  </url>
-  <url>
     <loc>http://localhost:8081/day/dayquote/</loc>
     <lastmod>2025-08-26T22:54:11+08:00</lastmod>
     <changefreq>daily</changefreq>
@@ -5760,6 +5672,22 @@
       rel="alternate"
       hreflang="zh-cn"
       href="http://localhost:8081/day/dayquote/"
+    />
+  </url>
+  <url>
+    <loc>http://localhost:8081/day/daypoetry/</loc>
+    <lastmod>2025-08-26T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="http://localhost:8081/en/day/daypoetry/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="zh-cn"
+      href="http://localhost:8081/day/daypoetry/"
     />
   </url>
   <url>
@@ -5956,1006 +5884,6 @@
   <url>
     <loc>http://localhost:8081/sophie/letter/to-find-you/</loc>
     <lastmod>2025-08-12T21:15:40+08:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0200.number-of-islands/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0200.number-of-islands/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0201.bitwise-and-of-numbers-range/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0201.bitwise-and-of-numbers-range/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0202.happy-number/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0202.happy-number/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0203.remove-linked-list-elements/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0203.remove-linked-list-elements/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0204.count-primes/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0204.count-primes/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0205.isomorphic-strings/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0205.isomorphic-strings/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0206.reverse-linked-list/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0206.reverse-linked-list/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0207.course-schedule/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0207.course-schedule/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0208.implement-trie-prefix-tree/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0208.implement-trie-prefix-tree/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0209.minimum-size-subarray-sum/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0209.minimum-size-subarray-sum/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0210.course-schedule-ii/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0210.course-schedule-ii/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0211.design-add-and-search-words-data-structure/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0211.design-add-and-search-words-data-structure/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0212.word-search-ii/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0212.word-search-ii/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0213.house-robber-ii/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0213.house-robber-ii/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0214.shortest-palindrome/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0214.shortest-palindrome/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0215.kth-largest-element-in-an-array/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0215.kth-largest-element-in-an-array/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0216.combination-sum-iii/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0216.combination-sum-iii/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0217.contains-duplicate/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0217.contains-duplicate/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0218.the-skyline-problem/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0218.the-skyline-problem/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0219.contains-duplicate-ii/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0219.contains-duplicate-ii/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0220.contains-duplicate-iii/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0220.contains-duplicate-iii/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0221.maximal-square/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0221.maximal-square/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0222.count-complete-tree-nodes/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0222.count-complete-tree-nodes/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0223.rectangle-area/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0223.rectangle-area/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0224.basic-calculator/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0224.basic-calculator/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0225.implement-stack-using-queues/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0225.implement-stack-using-queues/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0226.invert-binary-tree/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0226.invert-binary-tree/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0227.basic-calculator-ii/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0227.basic-calculator-ii/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0228.summary-ranges/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0228.summary-ranges/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0229.majority-element-ii/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0229.majority-element-ii/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0230.kth-smallest-element-in-a-bst/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0230.kth-smallest-element-in-a-bst/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0231.power-of-two/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0231.power-of-two/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0232.implement-queue-using-stacks/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0232.implement-queue-using-stacks/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0233.number-of-digit-one/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0233.number-of-digit-one/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0234.palindrome-linked-list/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0234.palindrome-linked-list/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0235.lowest-common-ancestor-of-a-binary-search-tree/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0235.lowest-common-ancestor-of-a-binary-search-tree/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0236.lowest-common-ancestor-of-a-binary-tree/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0236.lowest-common-ancestor-of-a-binary-tree/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0237.delete-node-in-a-linked-list/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0237.delete-node-in-a-linked-list/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0238.product-of-array-except-self/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0238.product-of-array-except-self/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0239.sliding-window-maximum/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0239.sliding-window-maximum/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0240.search-a-2d-matrix-ii/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0240.search-a-2d-matrix-ii/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0241.different-ways-to-add-parentheses/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0241.different-ways-to-add-parentheses/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0242.valid-anagram/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0242.valid-anagram/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0243.shortest-word-distance/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0243.shortest-word-distance/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0244.shortest-word-distance-ii/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0244.shortest-word-distance-ii/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0245.shortest-word-distance-iii/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0245.shortest-word-distance-iii/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0246.strobogrammatic-number/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0246.strobogrammatic-number/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0247.strobogrammatic-number-ii/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0247.strobogrammatic-number-ii/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0248.strobogrammatic-number-iii/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0248.strobogrammatic-number-iii/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0249.group-shifted-strings/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0249.group-shifted-strings/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0250.count-univalue-subtrees/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0250.count-univalue-subtrees/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0251.flatten-2d-vector/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0251.flatten-2d-vector/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0252.meeting-rooms/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0252.meeting-rooms/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0253.meeting-rooms-ii/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0253.meeting-rooms-ii/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0254.factor-combinations/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0254.factor-combinations/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0255.verify-preorder-sequence-in-binary-search-tree/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0255.verify-preorder-sequence-in-binary-search-tree/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0256.paint-house/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0256.paint-house/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0257.binary-tree-paths/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0257.binary-tree-paths/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0258.add-digits/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0258.add-digits/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0259.3sum-smaller/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0259.3sum-smaller/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0260.single-number-iii/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0260.single-number-iii/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0261.graph-valid-tree/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0261.graph-valid-tree/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0262.trips-and-users/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0262.trips-and-users/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0263.ugly-number/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0263.ugly-number/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0264.ugly-number-ii/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0264.ugly-number-ii/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0265.paint-house-ii/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0265.paint-house-ii/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0266.palindrome-permutation/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0266.palindrome-permutation/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0267.palindrome-permutation-ii/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0267.palindrome-permutation-ii/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0268.missing-number/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0268.missing-number/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0269.alien-dictionary/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0269.alien-dictionary/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0270.closest-binary-search-tree-value/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0270.closest-binary-search-tree-value/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0271.encode-and-decode-strings/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0271.encode-and-decode-strings/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0272.closest-binary-search-tree-value-ii/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0272.closest-binary-search-tree-value-ii/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0273.integer-to-english-words/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0273.integer-to-english-words/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0274.h-index/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0274.h-index/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0275.h-index-ii/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0275.h-index-ii/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0276.paint-fence/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0276.paint-fence/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0277.find-the-celebrity/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0277.find-the-celebrity/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0278.first-bad-version/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0278.first-bad-version/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0279.perfect-squares/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0279.perfect-squares/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0280.wiggle-sort/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0280.wiggle-sort/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0281.zigzag-iterator/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0281.zigzag-iterator/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0282.expression-add-operators/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0282.expression-add-operators/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0283.move-zeroes/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0283.move-zeroes/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0284.peeking-iterator/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0284.peeking-iterator/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0285.inorder-successor-in-bst/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0285.inorder-successor-in-bst/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0286.walls-and-gates/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0286.walls-and-gates/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0287.find-the-duplicate-number/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0287.find-the-duplicate-number/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0288.unique-word-abbreviation/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0288.unique-word-abbreviation/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0289.game-of-life/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0289.game-of-life/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0290.word-pattern/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0290.word-pattern/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0291.word-pattern-ii/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0291.word-pattern-ii/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0292.nim-game/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0292.nim-game/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0293.flip-game/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0293.flip-game/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0294.flip-game-ii/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0294.flip-game-ii/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0295.find-median-from-data-stream/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0295.find-median-from-data-stream/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0296.best-meeting-point/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0296.best-meeting-point/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0297.serialize-and-deserialize-binary-tree/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0297.serialize-and-deserialize-binary-tree/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0298.binary-tree-longest-consecutive-sequence/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0298.binary-tree-longest-consecutive-sequence/readme_en/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0299.bulls-and-cows/readme/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:8081/science/computer/algorithm/leetcode/0200-0299/0299.bulls-and-cows/readme_en/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>

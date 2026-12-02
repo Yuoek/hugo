@@ -43,8 +43,8 @@
   <link
     type="text/css"
     rel="stylesheet"
-    href="/css/main.bundle.min.86ccd18ce06f651ab764e32738475f9d9b6833ceef47668cdcb77461a76baa0205a4e5964cef31732f632d12bea6af5550c4bc87ddd8dba99daca4d807249728.css"
-    integrity="sha512-hszRjOBvZRq3ZOMnOEdfnZtoM87vR2aM3Ld0YadrqgIFpOWWTO8xcy9jLRK&#43;pq9VUMS8h93Y26mdrKTYBySXKA==">
+    href="/css/main.bundle.min.0acfe1444d8eddcce3056fcfc366a915c963ff5004b0c798892802bd76883575ac1ebfe547f8dc3388a6faad299ffc7953547ca887e3f284bc414434bcb87d36.css"
+    integrity="sha512-Cs/hRE2O3czjBW/Pw2apFclj/1AEsMeYiSgCvXaINXWsHr/lR/jcM4im&#43;q0pn/x5U1R8qIfj8oS8QUQ0vLh9Ng==">
 
   
   
@@ -136,7 +136,7 @@
     
     
     "mainEntityOfPage": "true",
-    "wordCount": "352"
+    "wordCount": "401"
   }]
   </script>
 
@@ -782,12 +782,16 @@
   
   
   
+    
+  
 
   
   
     
   
 
+  
+    
   
 
   
@@ -809,6 +813,8 @@
 
   <div class="flex flex-row flex-wrap items-center">
     
+    
+      <time datetime="2026-08-30T00:00:00&#43;00:00">30 August 2026</time>
     
 
     
@@ -842,7 +848,7 @@
         
   <details
     class="mt-2 mb-5 overflow-hidden rounded-lg ltr:ml-0 ltr:pl-5 rtl:mr-0 rtl:pr-5"
-    >
+    open>
     
   <summary
     class="py-1 text-lg font-semibold cursor-pointer bg-primary-200 text-neutral-800 ltr:-ml-5 ltr:pl-5 rtl:-mr-5 rtl:pr-5 dark:bg-primary-800 dark:text-neutral-100">
@@ -895,6 +901,15 @@
   href="#%e8%af%be%e5%a0%82%e5%ae%89%e8%a3%85%e9%85%8d%e7%bd%ae-hadood">课堂安装配置 Hadood</a></li>
 <li><a
   href="#%e5%ae%89%e8%a3%85%e8%84%9a%e6%9c%ac">安装脚本</a></li>
+<li><a
+  href="#termux-%e5%ae%89%e8%a3%85">Termux 安装</a>
+<ul>
+<li><a
+  href="#%e4%b8%8b%e8%bd%bd-hadoop">下载 hadoop</a></li>
+<li><a
+  href="#%e4%b8%8b%e8%bd%bd-hive">下载 hive</a></li>
+</ul>
+</li>
 </ul>
 <!-- mtoc-end -->
 
@@ -1043,7 +1058,6 @@
 </h2>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl"><span class="nb">echo</span> -e <span class="s1">&#39;192.168.34.143 master\n192.168.47.176 slave1\n192.168.36.107 slave2&#39;</span> &gt;&gt; /etc/hosts
 </span></span><span class="line"><span class="cl">
-</span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="nb">echo</span> <span class="s1">&#39;tar -zxvf /home/software/jdk-8u212-linux-x64.tar.gz -C /home/java/&#39;</span>
 </span></span><span class="line"><span class="cl">mkdir -p /home/java
 </span></span><span class="line"><span class="cl">tar -zxvf /home/software/jdk-8u212-linux-x64.tar.gz -C /home/java/
@@ -1060,6 +1074,38 @@
 </span></span><span class="line"><span class="cl">scp -r /etc/profile root@slave2:/etc/
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl">java -version
+</span></span></code></pre></div>
+<h2 class="relative group">Termux 安装 
+    <div id="termux-安装" class="anchor"></div>
+    
+</h2>
+
+<h3 class="relative group">下载 hadoop 
+    <div id="下载-hadoop" class="anchor"></div>
+    
+</h3>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-fallback" data-lang="fallback"><span class="line"><span class="cl">wget https://dlcdn.apache.org/hadoop/common/hadoop-3.5.0/hadoop-3.5.0-aarch64.tar.gz
+</span></span></code></pre></div><p>解压并移动</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">tar -zxvf hadoop-3.5.0-aarch64.tar.gz
+</span></span><span class="line"><span class="cl">mv hadoop-3.5.0-aarch64 ~/.yu
+</span></span></code></pre></div><p>配置变量</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl"><span class="nb">export</span> <span class="nv">HADOOP_HOME</span><span class="o">=</span><span class="nv">$HOME</span>/.yu/hadoop-3.5.0/
+</span></span><span class="line"><span class="cl"><span class="nb">export</span> <span class="nv">PATH</span><span class="o">=</span><span class="nv">$PATH</span>:<span class="nv">$HADOOP_HOME</span>/bin:<span class="nv">$HADOOP_HOME</span>/sbin
+</span></span><span class="line"><span class="cl"><span class="nb">export</span> <span class="nv">JAVA_HOME</span><span class="o">=</span>/usr/lib/jvm/java-21-openjdk
+</span></span></code></pre></div><p>刷新变量并运行 hadoop</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl"><span class="nb">source</span> ~/.zshrc
+</span></span><span class="line"><span class="cl">hadoop
+</span></span></code></pre></div>
+<h3 class="relative group">下载 hive 
+    <div id="下载-hive" class="anchor"></div>
+    
+</h3>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">aria2c -x <span class="m">16</span> -s <span class="m">16</span> https://archive.apache.org/dist/hive/hive-4.1.0/apache-hive-4.1.0-bin.tar.gz
+</span></span><span class="line"><span class="cl"><span class="c1"># 或</span>
+</span></span><span class="line"><span class="cl">wget -c https://archive.apache.org/dist/hive/hive-4.1.0/apache-hive-4.1.0-bin.tar.gz
+</span></span></code></pre></div><p>配置变量</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl"><span class="nb">export</span> <span class="nv">HIVE_HOME</span><span class="o">=</span><span class="nv">$HOME</span>/.yu/apache-hive-4.1.0-bin/
+</span></span><span class="line"><span class="cl"><span class="nb">export</span> <span class="nv">PATH</span><span class="o">=</span><span class="nv">$PATH</span>:<span class="nv">$HIVE_HOME</span>/bin
 </span></span></code></pre></div>
           
           
@@ -1179,6 +1225,8 @@
                   >MapReduce</span
                 >
                 <span class="mt-[0.1rem] text-xs text-neutral-500 dark:text-neutral-400">
+                  
+                    <time datetime="2026-08-30T00:00:00&#43;00:00">30 August 2026</time>
                   
                 </span>
               </span>
@@ -1429,8 +1477,14 @@ html.dark body {
   
     
   
+    
   
-  <p> 17 篇文章 - 2.40k 字 </p>
+    
+  
+    
+  
+  
+  <p> 20 篇文章 - 2.78k 字 </p>
   <p><span id="site-runtime" style="font‑family:monospace;display:inline‑block;min‑width:22ch;text‑align:right;"></span>  </p>
 </div>
 

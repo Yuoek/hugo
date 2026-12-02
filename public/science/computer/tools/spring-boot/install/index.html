@@ -43,8 +43,8 @@
   <link
     type="text/css"
     rel="stylesheet"
-    href="/css/main.bundle.min.86ccd18ce06f651ab764e32738475f9d9b6833ceef47668cdcb77461a76baa0205a4e5964cef31732f632d12bea6af5550c4bc87ddd8dba99daca4d807249728.css"
-    integrity="sha512-hszRjOBvZRq3ZOMnOEdfnZtoM87vR2aM3Ld0YadrqgIFpOWWTO8xcy9jLRK&#43;pq9VUMS8h93Y26mdrKTYBySXKA==">
+    href="/css/main.bundle.min.0acfe1444d8eddcce3056fcfc366a915c963ff5004b0c798892802bd76883575ac1ebfe547f8dc3388a6faad299ffc7953547ca887e3f284bc414434bcb87d36.css"
+    integrity="sha512-Cs/hRE2O3czjBW/Pw2apFclj/1AEsMeYiSgCvXaINXWsHr/lR/jcM4im&#43;q0pn/x5U1R8qIfj8oS8QUQ0vLh9Ng==">
 
   
   
@@ -132,7 +132,7 @@
     
     
     "mainEntityOfPage": "true",
-    "wordCount": "52"
+    "wordCount": "127"
   }]
   </script>
 
@@ -778,12 +778,16 @@
   
   
   
+    
+  
 
   
   
     
   
 
+  
+    
   
 
   
@@ -805,6 +809,8 @@
 
   <div class="flex flex-row flex-wrap items-center">
     
+    
+      <time datetime="2026-09-01T00:00:00&#43;00:00">1 September 2026</time>
     
 
     
@@ -863,6 +869,45 @@
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">spring --version
 </span></span></code></pre></div><p>查看 springboot</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">sdk ls springboot
+</span></span></code></pre></div>
+<h2 class="relative group">Termux 
+    <div id="termux" class="anchor"></div>
+    
+</h2>
+<p>安装好 sdk 后，创建</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">mkdir -p ~/.sdkman/candidates/java
+</span></span></code></pre></div><p>将 pkg 安装的 java 软链接</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">ln -s /data/data/com.termux/files/usr/lib/jvm/java-21-openjdk ~/.sdkman/candidates/java/current
+</span></span></code></pre></div><p>校验</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">ls -l ~/.sdkman/candidates/java/
+</span></span><span class="line"><span class="cl">~/.sdkman/candidates/java/current/bin/java -version
+</span></span></code></pre></div><p>创建 spring-boot 项目</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">spring init --build<span class="o">=</span>maven --dependencies<span class="o">=</span>web example
+</span></span></code></pre></div><p>测试代码, ExampleApplication.java</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-java" data-lang="java"><span class="line"><span class="cl"><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="kn">package</span><span class="w"> </span><span class="nn">com.example.example</span><span class="p">;</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="kn">import</span><span class="w"> </span><span class="nn">org.springframework.boot.SpringApplication</span><span class="p">;</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="kn">import</span><span class="w"> </span><span class="nn">org.springframework.boot.autoconfigure.SpringBootApplication</span><span class="p">;</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="kn">import</span><span class="w"> </span><span class="nn">org.springframework.web.bind.annotation.GetMapping</span><span class="p">;</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="kn">import</span><span class="w"> </span><span class="nn">org.springframework.web.bind.annotation.RestController</span><span class="p">;</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="nd">@SpringBootApplication</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="nd">@RestController</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">ExampleApplication</span><span class="w"> </span><span class="p">{</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="n">String</span><span class="o">[]</span><span class="w"> </span><span class="n">args</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="c1">// 这里！！必须写 ExampleApplication.class</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="n">SpringApplication</span><span class="p">.</span><span class="na">run</span><span class="p">(</span><span class="n">ExampleApplication</span><span class="p">.</span><span class="na">class</span><span class="p">,</span><span class="w"> </span><span class="n">args</span><span class="p">);</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="p">}</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nd">@GetMapping</span><span class="p">(</span><span class="s">&#34;/&#34;</span><span class="p">)</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="n">String</span><span class="w"> </span><span class="nf">hello</span><span class="p">(){</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="s">&#34;Hello SpringBoot! Termux running successfully!&#34;</span><span class="p">;</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="p">}</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="p">}</span><span class="w">
+</span></span></span></code></pre></div><p>启动</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">mvn spring-boot:run
 </span></span></code></pre></div>
           
           
@@ -936,6 +981,8 @@
                   >示例</span
                 >
                 <span class="mt-[0.1rem] text-xs text-neutral-500 dark:text-neutral-400">
+                  
+                    <time datetime="2026-09-01T00:00:00&#43;00:00">1 September 2026</time>
                   
                 </span>
               </span>
@@ -1191,8 +1238,14 @@ html.dark body {
   
     
   
+    
   
-  <p> 17 篇文章 - 2.40k 字 </p>
+    
+  
+    
+  
+  
+  <p> 20 篇文章 - 2.78k 字 </p>
   <p><span id="site-runtime" style="font‑family:monospace;display:inline‑block;min‑width:22ch;text‑align:right;"></span>  </p>
 </div>
 

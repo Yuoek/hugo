@@ -200,7 +200,8 @@ section blockquote {
 /* 正文英文：VerondSon‑Regular，限定拉丁字母区间 */
 @font-face {  
   font-family: 'posts-font-en';  
-  src: url('/fonts/SuperSimpleBrushScript-1Wy2.ttf') format('truetype');  
+  src: url('/fonts/方正仿宋简体.ttf') format('truetype');  
+  /* src: url('/fonts/SuperSimpleBrushScript-1Wy2.ttf') format('truetype');   */
   font-weight: normal;  
   font-style: normal;
   font-display: swap;
@@ -213,7 +214,7 @@ section blockquote {
       U+0180-024F;
 }
 
-/* 正文英文：VerondSon‑Regular，限定拉丁字母区间 */
+/* code */
 @font-face {  
   font-family: 'code-font';  
   src: url('/fonts/JetBrainsMonoNerdFont-Regular.ttf') format('truetype');  
