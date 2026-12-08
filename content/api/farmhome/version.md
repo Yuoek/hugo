@@ -15,6 +15,6 @@ build:
 sitemap:
   disable: true
 ---
-新增应用版本更新通知弹窗
-新增 Hugo 版本信息接口
-更新检查失败时不影响登录和监控功能
+Dear Yuoek:
+FarmHome version 0.9.0
+遇光见影，遇你见爱！ 🦋
