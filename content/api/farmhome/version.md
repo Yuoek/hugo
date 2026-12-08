@@ -1,10 +1,9 @@
 ---
 title: FarmHome版本信息
+date: 2026-12-09
 type: farmhome-version
 layout: version
 url: /api/farmhome
-outputs:
-  - farmhomeversion
 versionCode: 28
 versionName: 1.17.0
 publishedAt: 2026-12-08T22:30:00+08:00
