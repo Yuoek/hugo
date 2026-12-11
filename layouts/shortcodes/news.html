@@ -1,0 +1,18 @@
+{{- $title := strings.TrimSpace (default "" (.Get "title")) -}}
+{{- $news := strings.TrimSpace (.Inner | plainify | htmlUnescape) -}}
+{{- $subtitle := strings.TrimSpace (default "" (.Get "subtitle")) -}}
+{{- $subnews := strings.TrimSpace (default "" (.Get "subnews")) -}}
+{{- if not $title -}}
+  {{- errorf "news shortcode 缺少 title: %s" .Position -}}
+{{- end -}}
+{{- if not $subtitle -}}
+  {{- errorf "news shortcode 缺少 subtitle: %s" .Position -}}
+{{- end -}}
+{{- dict
+  "title" $title
+  "subtitle" $subtitle
+  "news" $news
+  "subnews" $subnews
+  "publishedAt" (.Page.Date.Format "2006-01-02T15:04:05-07:00")
+  | jsonify
+-}}

@@ -1,0 +1,12 @@
+{{- $versionCode := int (default 0 (.Get "code")) -}}
+{{- $versionName := strings.Trim (default "" (.Get "name")) " vV" -}}
+{{- $downloadURL := strings.TrimSpace (default "" (.Get "download")) -}}
+{{- $changelog := strings.TrimSpace (.Inner | plainify | htmlUnescape) -}}
+{{- dict
+  "versionCode" $versionCode
+  "versionName" $versionName
+  "publishedAt" (.Page.Date.Format "2006-01-02T15:04:05-07:00")
+  "downloadUrl" $downloadURL
+  "changelog" $changelog
+  | jsonify
+-}}

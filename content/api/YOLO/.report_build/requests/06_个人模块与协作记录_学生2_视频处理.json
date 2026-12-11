@@ -1,0 +1,57 @@
+{
+  "mode": "draft",
+  "document_type": "course_report",
+  "metadata": {
+    "author": "学生 2（视频处理）",
+    "institution": "课程实训报告",
+    "course": "智能监测软件系统设计与实现",
+    "date": "2026年12月",
+    "title": "个人实验报告：视频流接入、显示与识别测试"
+  },
+  "requirements": {
+    "citation_style": "GB/T 7714-2015 numeric",
+    "include_toc": true,
+    "cover_choice": "generic",
+    "external_template": null,
+    "conflict_resolution": null,
+    "required_metadata": []
+  },
+  "content": {
+    "markdown": "# 个人任务与完成边界\n\n本人负责学生 2 的“视频处理”模块，主要实现摄像头、RTSP 和本地视频文件接入，使用 OpenCV 读取帧，在后台线程维护最新画面，并提供 FPS、丢帧、重连次数和 MJPEG 预览接口。交付代码为 `video_capture_module.py`。本报告同时使用三种导出模型对验证集图像进行离线识别，作为视觉链路的算法侧证据。\n\n# 视频采集实现\n\n`PoultryCoopVideoCapture` 将视频打开、读取和业务消费解耦。RTSP 输入优先使用 FFMPEG 后端，并设置 TCP 传输、缓冲区 1 和 3000 ms 超时；USB 设备号和本地文件路径使用普通 `VideoCapture` 打开[@opencv]。后台线程连续读取画面，在锁保护下替换 `latest_frame`，消费者只取得最新帧，避免旧帧无限积压。\n\n读取失败时模块释放句柄、累加丢帧计数并在下一循环尝试重连；连续打开失败达到最大次数后退出。状态接口返回连接状态、30 帧滑动窗口平均 FPS、累计帧数、丢帧数和重连次数。MJPEG 生成器按 JPEG 质量 70 编码画面，适合浏览器实时预览。\n\n{{figure:video_pipeline}}\n\n| 方法或属性 | 输入与输出 | 作用 |\n|---|---|---|\n| `_open_stream` | 视频源字符串或设备号，返回打开结果 | 选择 RTSP 或普通来源 |\n| `_capture_thread` | 无输入，持续更新 latest_frame | 后台采集与断线重连 |\n| `get_frame` | 返回图像副本与成功标志 | 向检测模块提供线程安全帧 |\n| `get_status` | 返回连接、FPS、总量、丢帧、重连 | 运行状态观测 |\n| `generate_mjpeg` | 逐帧生成 JPEG 数据块 | Web 预览数据流 |\n| `stop` | 停止循环并释放句柄 | 资源回收 |\n\n# 视频质量与算法侧测试\n\n当前环境没有配置真实摄像头地址，因此本次不能报告物理断网恢复时延。已完成静态代码审查与语法检查；断线分支、最大重连次数、句柄释放和状态统计均能在代码路径中找到。真实验收应分别断开网络 5 秒、30 秒和 60 秒，记录首次恢复时间、丢帧量和重建次数。\n\n模型测试使用固定的 50 张验证图，统一输入尺寸 640、置信度阈值 0.25、IoU 0.7。三份导出权重均被重新加载，说明视频模块后续可以调用 Ultralytics 模型对象处理 `get_frame` 返回的图像。仍需注意，当前 `video_capture_module.py` 的主循环没有直接调用检测器，因此“取帧到检测再到预览”的在线闭环尚未集成。\n\n{{figure:yolo8_contact}}\n\n在 6 张抽样图中，YOLOv8 对 5 张至少产生一个检测框，能够识别鸡、鸭和部分多目标画面；067 图中的鸭未被检出，079 图中的鸭也未达到检测阈值。YOLO26 在 002 和 067 上漏检，并把 079 的鸭误判为猪；YOLOv5 把 002 的鸡误判为牛，079 仍然漏检。这些结果说明画面接入完成不等于检测稳定，应保留人工复核并继续扩充困难样本。\n\n# 接口数据约定\n\n检测模块应接受 BGR 三通道数组，返回类别、置信度和归一化边界框；视频模块只负责取帧与状态，不承接业务告警。若后续需要逐帧保存或跟踪，必须增加有界队列和持久化策略，不能继续依赖“只保留最新帧”的语义。出图分辨率建议按模型输入需求缩放，但不得改变标注框与原图坐标的映射关系。\n\n# 个人协作记录与结论\n\n本人向模型组提供可读取的图像接口，向集成组提供状态查询和 MJPEG 生成器，并使用统一的验证图完成算法侧抽检。当前交付证明视频类代码结构完整、模型可处理数据集中图片；未完成项是真实视频源联调、检测器嵌入主循环和长时间稳定性测试。\n\n下一阶段应加入一个统一循环：采集线程取帧、检测器推理、在副本上绘制结果、编码为 MJPEG，同时把状态与检测统计写入同一日志。只有完成该循环并通过连续运行测试，才能把“视频接入模块”升级为“实时视觉监测功能”。\n",
+    "source_docx": null,
+    "abstract_cn": "",
+    "keywords_cn": [],
+    "abstract_en": "",
+    "keywords_en": []
+  },
+  "citations": [
+    {
+      "id": "opencv",
+      "type": "web",
+      "authors": [
+        "OpenCV"
+      ],
+      "title": "OpenCV: cv::VideoCapture Class Reference",
+      "year": "2025",
+      "accessed": "2026-12-09",
+      "url": "https://docs.opencv.org/4.12.0/d8/dfe/classcv_1_1VideoCapture.html"
+    }
+  ],
+  "assets": [
+    {
+      "id": "video_pipeline",
+      "kind": "figure",
+      "path": "/data/data/com.termux/files/home/Sophiw/YOLO/report_assets/personal_video_pipeline.png",
+      "caption": "视频采集与检测调用链路",
+      "width_mm": 142
+    },
+    {
+      "id": "yolo8_contact",
+      "kind": "figure",
+      "path": "/data/data/com.termux/files/home/Sophiw/YOLO/report_assets/../deliverables/model_tests/yolo8_contact_sheet.jpg",
+      "caption": "YOLOv8 在 6 张验证图上的识别结果",
+      "width_mm": 148
+    }
+  ],
+  "output_name": "06_个人模块与协作记录_学生2_视频处理.docx"
+}

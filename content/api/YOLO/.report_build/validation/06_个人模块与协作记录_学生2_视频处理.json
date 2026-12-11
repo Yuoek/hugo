@@ -1,0 +1,27 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [],
+  "metrics": {
+    "paragraphs": 60,
+    "tables": 2,
+    "sections": 3,
+    "fields": {
+      "TOC": 1,
+      "STYLEREF": 2,
+      "SEQ": 2
+    },
+    "fonts": [
+      "Arial",
+      "Times New Roman",
+      "宋体",
+      "黑体"
+    ],
+    "revisions": 0,
+    "placeholders": 0,
+    "content_tables": 1,
+    "repeating_table_headers": 1,
+    "figures": 2,
+    "field_captions": 2
+  }
+}

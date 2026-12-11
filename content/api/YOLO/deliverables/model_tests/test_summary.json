@@ -1,0 +1,1216 @@
+{
+  "dataset": "/home/yang/Yuoek/Yolo/training/datasets/animals/animal.yaml",
+  "split": "val",
+  "imgsz": 640,
+  "confidence": 0.25,
+  "iou": 0.7,
+  "models": [
+    {
+      "model": "yolo26",
+      "source_weight": "/home/yang/Yuoek/Yolo/training/runs/yolo26n_animals/weights/best.pt",
+      "exported_weight": "/home/yang/Yuoek/Yolo/deliverables/models/yolo26Exp.pt",
+      "sha256": "de1cb1c0c990843deb9ab3a838788db8cc7c83a47c96d77df3cb0ca56ee1bd72",
+      "size_bytes": 5396613,
+      "load_seconds": 0.024735,
+      "validation": {
+        "precision": 0.549955,
+        "recall": 0.54721,
+        "mAP50": 0.608458,
+        "mAP50-95": 0.301631,
+        "speed_ms": {
+          "preprocess": 0.573446,
+          "inference": 2.208478,
+          "loss": 0.000358,
+          "postprocess": 0.776412
+        }
+      },
+      "per_class": {
+        "chicken": {
+          "validation_mAP50-95": 0.421036,
+          "predicted_instances_at_conf_0.25": 13,
+          "mean_prediction_confidence": 0.558221
+        },
+        "duck": {
+          "validation_mAP50-95": 0.263315,
+          "predicted_instances_at_conf_0.25": 11,
+          "mean_prediction_confidence": 0.363681
+        },
+        "pig": {
+          "validation_mAP50-95": 0.267977,
+          "predicted_instances_at_conf_0.25": 10,
+          "mean_prediction_confidence": 0.435905
+        },
+        "cow": {
+          "validation_mAP50-95": 0.212042,
+          "predicted_instances_at_conf_0.25": 15,
+          "mean_prediction_confidence": 0.409613
+        },
+        "horse": {
+          "validation_mAP50-95": 0.343785,
+          "predicted_instances_at_conf_0.25": 7,
+          "mean_prediction_confidence": 0.429451
+        }
+      },
+      "prediction": {
+        "images": 50,
+        "total_detections": 56,
+        "class_counts": {
+          "chicken": 13,
+          "cow": 15,
+          "duck": 11,
+          "horse": 7,
+          "pig": 10
+        },
+        "per_image": [
+          {
+            "image": "002.jpg",
+            "detections": 0,
+            "classes": {}
+          },
+          {
+            "image": "005.jpg",
+            "detections": 1,
+            "classes": {
+              "chicken": 1
+            }
+          },
+          {
+            "image": "006.jpg",
+            "detections": 1,
+            "classes": {
+              "chicken": 1
+            }
+          },
+          {
+            "image": "018.jpg",
+            "detections": 1,
+            "classes": {
+              "chicken": 1
+            }
+          },
+          {
+            "image": "024.jpg",
+            "detections": 2,
+            "classes": {
+              "chicken": 1,
+              "duck": 1
+            }
+          },
+          {
+            "image": "036.jpg",
+            "detections": 1,
+            "classes": {
+              "chicken": 1
+            }
+          },
+          {
+            "image": "038.jpg",
+            "detections": 2,
+            "classes": {
+              "chicken": 2
+            }
+          },
+          {
+            "image": "040.jpg",
+            "detections": 1,
+            "classes": {
+              "chicken": 1
+            }
+          },
+          {
+            "image": "049.jpg",
+            "detections": 0,
+            "classes": {}
+          },
+          {
+            "image": "057.jpg",
+            "detections": 3,
+            "classes": {
+              "duck": 3
+            }
+          },
+          {
+            "image": "059.jpg",
+            "detections": 1,
+            "classes": {
+              "duck": 1
+            }
+          },
+          {
+            "image": "067.jpg",
+            "detections": 0,
+            "classes": {}
+          },
+          {
+            "image": "069.jpg",
+            "detections": 0,
+            "classes": {}
+          },
+          {
+            "image": "079.jpg",
+            "detections": 1,
+            "classes": {
+              "pig": 1
+            }
+          },
+          {
+            "image": "080.jpg",
+            "detections": 1,
+            "classes": {
+              "duck": 1
+            }
+          },
+          {
+            "image": "082.jpg",
+            "detections": 1,
+            "classes": {
+              "duck": 1
+            }
+          },
+          {
+            "image": "089.jpg",
+            "detections": 1,
+            "classes": {
+              "duck": 1
+            }
+          },
+          {
+            "image": "090.jpg",
+            "detections": 2,
+            "classes": {
+              "duck": 2
+            }
+          },
+          {
+            "image": "092.jpg",
+            "detections": 0,
+            "classes": {}
+          },
+          {
+            "image": "098.jpg",
+            "detections": 1,
+            "classes": {
+              "pig": 1
+            }
+          },
+          {
+            "image": "101.jpg",
+            "detections": 0,
+            "classes": {}
+          },
+          {
+            "image": "110.jpg",
+            "detections": 1,
+            "classes": {
+              "pig": 1
+            }
+          },
+          {
+            "image": "118.jpg",
+            "detections": 1,
+            "classes": {
+              "cow": 1
+            }
+          },
+          {
+            "image": "131.jpg",
+            "detections": 1,
+            "classes": {
+              "duck": 1
+            }
+          },
+          {
+            "image": "132.jpg",
+            "detections": 1,
+            "classes": {
+              "pig": 1
+            }
+          },
+          {
+            "image": "134.jpg",
+            "detections": 2,
+            "classes": {
+              "pig": 2
+            }
+          },
+          {
+            "image": "141.jpg",
+            "detections": 1,
+            "classes": {
+              "cow": 1
+            }
+          },
+          {
+            "image": "144.jpg",
+            "detections": 1,
+            "classes": {
+              "pig": 1
+            }
+          },
+          {
+            "image": "147.jpg",
+            "detections": 1,
+            "classes": {
+              "pig": 1
+            }
+          },
+          {
+            "image": "149.jpg",
+            "detections": 2,
+            "classes": {
+              "pig": 2
+            }
+          },
+          {
+            "image": "154.jpg",
+            "detections": 2,
+            "classes": {
+              "cow": 2
+            }
+          },
+          {
+            "image": "160.jpg",
+            "detections": 1,
+            "classes": {
+              "cow": 1
+            }
+          },
+          {
+            "image": "162.jpg",
+            "detections": 1,
+            "classes": {
+              "cow": 1
+            }
+          },
+          {
+            "image": "165.jpg",
+            "detections": 1,
+            "classes": {
+              "chicken": 1
+            }
+          },
+          {
+            "image": "171.jpg",
+            "detections": 0,
+            "classes": {}
+          },
+          {
+            "image": "174.jpg",
+            "detections": 1,
+            "classes": {
+              "chicken": 1
+            }
+          },
+          {
+            "image": "177.jpg",
+            "detections": 2,
+            "classes": {
+              "cow": 2
+            }
+          },
+          {
+            "image": "178.jpg",
+            "detections": 1,
+            "classes": {
+              "cow": 1
+            }
+          },
+          {
+            "image": "193.jpg",
+            "detections": 0,
+            "classes": {}
+          },
+          {
+            "image": "202.jpg",
+            "detections": 1,
+            "classes": {
+              "horse": 1
+            }
+          },
+          {
+            "image": "206.jpg",
+            "detections": 1,
+            "classes": {
+              "horse": 1
+            }
+          },
+          {
+            "image": "222.jpg",
+            "detections": 1,
+            "classes": {
+              "horse": 1
+            }
+          },
+          {
+            "image": "223.jpg",
+            "detections": 1,
+            "classes": {
+              "horse": 1
+            }
+          },
+          {
+            "image": "225.jpg",
+            "detections": 2,
+            "classes": {
+              "chicken": 1,
+              "cow": 1
+            }
+          },
+          {
+            "image": "228.jpg",
+            "detections": 2,
+            "classes": {
+              "cow": 1,
+              "horse": 1
+            }
+          },
+          {
+            "image": "231.jpg",
+            "detections": 1,
+            "classes": {
+              "cow": 1
+            }
+          },
+          {
+            "image": "232.jpg",
+            "detections": 1,
+            "classes": {
+              "chicken": 1
+            }
+          },
+          {
+            "image": "234.jpg",
+            "detections": 1,
+            "classes": {
+              "chicken": 1
+            }
+          },
+          {
+            "image": "243.jpg",
+            "detections": 1,
+            "classes": {
+              "horse": 1
+            }
+          },
+          {
+            "image": "249.jpg",
+            "detections": 4,
+            "classes": {
+              "cow": 3,
+              "horse": 1
+            }
+          }
+        ],
+        "contact_sheet": "/home/yang/Yuoek/Yolo/deliverables/model_tests/yolo26_contact_sheet.jpg"
+      }
+    },
+    {
+      "model": "yolo8",
+      "source_weight": "/home/yang/Yuoek/Yolo/training/runs/yolov8n_animals/weights/best.pt",
+      "exported_weight": "/home/yang/Yuoek/Yolo/deliverables/models/yolo8Exp.pt",
+      "sha256": "d5c718a6b66abdf5f4eae5dd3829b01be515325de9e3cd200112e10815279aa3",
+      "size_bytes": 6257834,
+      "load_seconds": 0.053495,
+      "validation": {
+        "precision": 0.650401,
+        "recall": 0.572748,
+        "mAP50": 0.65711,
+        "mAP50-95": 0.333279,
+        "speed_ms": {
+          "preprocess": 0.297047,
+          "inference": 1.948278,
+          "loss": 0.000393,
+          "postprocess": 0.46701
+        }
+      },
+      "per_class": {
+        "chicken": {
+          "validation_mAP50-95": 0.465455,
+          "predicted_instances_at_conf_0.25": 11,
+          "mean_prediction_confidence": 0.606272
+        },
+        "duck": {
+          "validation_mAP50-95": 0.33804,
+          "predicted_instances_at_conf_0.25": 9,
+          "mean_prediction_confidence": 0.402731
+        },
+        "pig": {
+          "validation_mAP50-95": 0.261308,
+          "predicted_instances_at_conf_0.25": 14,
+          "mean_prediction_confidence": 0.41178
+        },
+        "cow": {
+          "validation_mAP50-95": 0.205852,
+          "predicted_instances_at_conf_0.25": 21,
+          "mean_prediction_confidence": 0.478991
+        },
+        "horse": {
+          "validation_mAP50-95": 0.39574,
+          "predicted_instances_at_conf_0.25": 8,
+          "mean_prediction_confidence": 0.444758
+        }
+      },
+      "prediction": {
+        "images": 50,
+        "total_detections": 63,
+        "class_counts": {
+          "chicken": 11,
+          "cow": 21,
+          "duck": 9,
+          "horse": 8,
+          "pig": 14
+        },
+        "per_image": [
+          {
+            "image": "002.jpg",
+            "detections": 1,
+            "classes": {
+              "chicken": 1
+            }
+          },
+          {
+            "image": "005.jpg",
+            "detections": 2,
+            "classes": {
+              "chicken": 1,
+              "duck": 1
+            }
+          },
+          {
+            "image": "006.jpg",
+            "detections": 1,
+            "classes": {
+              "chicken": 1
+            }
+          },
+          {
+            "image": "018.jpg",
+            "detections": 0,
+            "classes": {}
+          },
+          {
+            "image": "024.jpg",
+            "detections": 3,
+            "classes": {
+              "chicken": 2,
+              "duck": 1
+            }
+          },
+          {
+            "image": "036.jpg",
+            "detections": 1,
+            "classes": {
+              "chicken": 1
+            }
+          },
+          {
+            "image": "038.jpg",
+            "detections": 2,
+            "classes": {
+              "chicken": 2
+            }
+          },
+          {
+            "image": "040.jpg",
+            "detections": 1,
+            "classes": {
+              "chicken": 1
+            }
+          },
+          {
+            "image": "049.jpg",
+            "detections": 1,
+            "classes": {
+              "horse": 1
+            }
+          },
+          {
+            "image": "057.jpg",
+            "detections": 0,
+            "classes": {}
+          },
+          {
+            "image": "059.jpg",
+            "detections": 0,
+            "classes": {}
+          },
+          {
+            "image": "067.jpg",
+            "detections": 1,
+            "classes": {
+              "duck": 1
+            }
+          },
+          {
+            "image": "069.jpg",
+            "detections": 1,
+            "classes": {
+              "duck": 1
+            }
+          },
+          {
+            "image": "079.jpg",
+            "detections": 0,
+            "classes": {}
+          },
+          {
+            "image": "080.jpg",
+            "detections": 1,
+            "classes": {
+              "duck": 1
+            }
+          },
+          {
+            "image": "082.jpg",
+            "detections": 1,
+            "classes": {
+              "chicken": 1
+            }
+          },
+          {
+            "image": "089.jpg",
+            "detections": 3,
+            "classes": {
+              "duck": 3
+            }
+          },
+          {
+            "image": "090.jpg",
+            "detections": 1,
+            "classes": {
+              "duck": 1
+            }
+          },
+          {
+            "image": "092.jpg",
+            "detections": 0,
+            "classes": {}
+          },
+          {
+            "image": "098.jpg",
+            "detections": 2,
+            "classes": {
+              "pig": 2
+            }
+          },
+          {
+            "image": "101.jpg",
+            "detections": 1,
+            "classes": {
+              "chicken": 1
+            }
+          },
+          {
+            "image": "110.jpg",
+            "detections": 2,
+            "classes": {
+              "pig": 2
+            }
+          },
+          {
+            "image": "118.jpg",
+            "detections": 1,
+            "classes": {
+              "cow": 1
+            }
+          },
+          {
+            "image": "131.jpg",
+            "detections": 2,
+            "classes": {
+              "pig": 2
+            }
+          },
+          {
+            "image": "132.jpg",
+            "detections": 1,
+            "classes": {
+              "pig": 1
+            }
+          },
+          {
+            "image": "134.jpg",
+            "detections": 1,
+            "classes": {
+              "pig": 1
+            }
+          },
+          {
+            "image": "141.jpg",
+            "detections": 0,
+            "classes": {}
+          },
+          {
+            "image": "144.jpg",
+            "detections": 1,
+            "classes": {
+              "pig": 1
+            }
+          },
+          {
+            "image": "147.jpg",
+            "detections": 3,
+            "classes": {
+              "pig": 3
+            }
+          },
+          {
+            "image": "149.jpg",
+            "detections": 1,
+            "classes": {
+              "pig": 1
+            }
+          },
+          {
+            "image": "154.jpg",
+            "detections": 2,
+            "classes": {
+              "cow": 2
+            }
+          },
+          {
+            "image": "160.jpg",
+            "detections": 0,
+            "classes": {}
+          },
+          {
+            "image": "162.jpg",
+            "detections": 2,
+            "classes": {
+              "cow": 2
+            }
+          },
+          {
+            "image": "165.jpg",
+            "detections": 1,
+            "classes": {
+              "cow": 1
+            }
+          },
+          {
+            "image": "171.jpg",
+            "detections": 1,
+            "classes": {
+              "pig": 1
+            }
+          },
+          {
+            "image": "174.jpg",
+            "detections": 3,
+            "classes": {
+              "cow": 3
+            }
+          },
+          {
+            "image": "177.jpg",
+            "detections": 1,
+            "classes": {
+              "cow": 1
+            }
+          },
+          {
+            "image": "178.jpg",
+            "detections": 1,
+            "classes": {
+              "cow": 1
+            }
+          },
+          {
+            "image": "193.jpg",
+            "detections": 1,
+            "classes": {
+              "cow": 1
+            }
+          },
+          {
+            "image": "202.jpg",
+            "detections": 1,
+            "classes": {
+              "cow": 1
+            }
+          },
+          {
+            "image": "206.jpg",
+            "detections": 1,
+            "classes": {
+              "horse": 1
+            }
+          },
+          {
+            "image": "222.jpg",
+            "detections": 1,
+            "classes": {
+              "horse": 1
+            }
+          },
+          {
+            "image": "223.jpg",
+            "detections": 2,
+            "classes": {
+              "cow": 1,
+              "horse": 1
+            }
+          },
+          {
+            "image": "225.jpg",
+            "detections": 1,
+            "classes": {
+              "cow": 1
+            }
+          },
+          {
+            "image": "228.jpg",
+            "detections": 2,
+            "classes": {
+              "cow": 1,
+              "horse": 1
+            }
+          },
+          {
+            "image": "231.jpg",
+            "detections": 1,
+            "classes": {
+              "cow": 1
+            }
+          },
+          {
+            "image": "232.jpg",
+            "detections": 1,
+            "classes": {
+              "horse": 1
+            }
+          },
+          {
+            "image": "234.jpg",
+            "detections": 1,
+            "classes": {
+              "cow": 1
+            }
+          },
+          {
+            "image": "243.jpg",
+            "detections": 1,
+            "classes": {
+              "horse": 1
+            }
+          },
+          {
+            "image": "249.jpg",
+            "detections": 4,
+            "classes": {
+              "cow": 3,
+              "horse": 1
+            }
+          }
+        ],
+        "contact_sheet": "/home/yang/Yuoek/Yolo/deliverables/model_tests/yolo8_contact_sheet.jpg"
+      }
+    },
+    {
+      "model": "yolo5",
+      "source_weight": "/home/yang/Yuoek/Yolo/training/runs/yolov5n_animals/weights/best.pt",
+      "exported_weight": "/home/yang/Yuoek/Yolo/deliverables/models/yolo5Exp.pt",
+      "sha256": "d0d455e01c9f5899f0d491fb43b2f349ee957e1572e13d0d7e75f152889bd87a",
+      "size_bytes": 5279362,
+      "load_seconds": 0.014138,
+      "validation": {
+        "precision": 0.679389,
+        "recall": 0.633297,
+        "mAP50": 0.633414,
+        "mAP50-95": 0.329037,
+        "speed_ms": {
+          "preprocess": 0.327351,
+          "inference": 1.771989,
+          "loss": 0.000326,
+          "postprocess": 0.427205
+        }
+      },
+      "per_class": {
+        "chicken": {
+          "validation_mAP50-95": 0.488805,
+          "predicted_instances_at_conf_0.25": 9,
+          "mean_prediction_confidence": 0.601961
+        },
+        "duck": {
+          "validation_mAP50-95": 0.267134,
+          "predicted_instances_at_conf_0.25": 12,
+          "mean_prediction_confidence": 0.480474
+        },
+        "pig": {
+          "validation_mAP50-95": 0.274975,
+          "predicted_instances_at_conf_0.25": 10,
+          "mean_prediction_confidence": 0.335172
+        },
+        "cow": {
+          "validation_mAP50-95": 0.234635,
+          "predicted_instances_at_conf_0.25": 22,
+          "mean_prediction_confidence": 0.422768
+        },
+        "horse": {
+          "validation_mAP50-95": 0.379636,
+          "predicted_instances_at_conf_0.25": 11,
+          "mean_prediction_confidence": 0.421129
+        }
+      },
+      "prediction": {
+        "images": 50,
+        "total_detections": 64,
+        "class_counts": {
+          "chicken": 9,
+          "cow": 22,
+          "duck": 12,
+          "horse": 11,
+          "pig": 10
+        },
+        "per_image": [
+          {
+            "image": "002.jpg",
+            "detections": 1,
+            "classes": {
+              "cow": 1
+            }
+          },
+          {
+            "image": "005.jpg",
+            "detections": 1,
+            "classes": {
+              "chicken": 1
+            }
+          },
+          {
+            "image": "006.jpg",
+            "detections": 1,
+            "classes": {
+              "chicken": 1
+            }
+          },
+          {
+            "image": "018.jpg",
+            "detections": 0,
+            "classes": {}
+          },
+          {
+            "image": "024.jpg",
+            "detections": 2,
+            "classes": {
+              "chicken": 2
+            }
+          },
+          {
+            "image": "036.jpg",
+            "detections": 1,
+            "classes": {
+              "chicken": 1
+            }
+          },
+          {
+            "image": "038.jpg",
+            "detections": 2,
+            "classes": {
+              "chicken": 2
+            }
+          },
+          {
+            "image": "040.jpg",
+            "detections": 1,
+            "classes": {
+              "chicken": 1
+            }
+          },
+          {
+            "image": "049.jpg",
+            "detections": 0,
+            "classes": {}
+          },
+          {
+            "image": "057.jpg",
+            "detections": 2,
+            "classes": {
+              "duck": 2
+            }
+          },
+          {
+            "image": "059.jpg",
+            "detections": 2,
+            "classes": {
+              "duck": 2
+            }
+          },
+          {
+            "image": "067.jpg",
+            "detections": 1,
+            "classes": {
+              "duck": 1
+            }
+          },
+          {
+            "image": "069.jpg",
+            "detections": 1,
+            "classes": {
+              "duck": 1
+            }
+          },
+          {
+            "image": "079.jpg",
+            "detections": 0,
+            "classes": {}
+          },
+          {
+            "image": "080.jpg",
+            "detections": 1,
+            "classes": {
+              "duck": 1
+            }
+          },
+          {
+            "image": "082.jpg",
+            "detections": 1,
+            "classes": {
+              "duck": 1
+            }
+          },
+          {
+            "image": "089.jpg",
+            "detections": 3,
+            "classes": {
+              "duck": 3
+            }
+          },
+          {
+            "image": "090.jpg",
+            "detections": 1,
+            "classes": {
+              "duck": 1
+            }
+          },
+          {
+            "image": "092.jpg",
+            "detections": 0,
+            "classes": {}
+          },
+          {
+            "image": "098.jpg",
+            "detections": 1,
+            "classes": {
+              "pig": 1
+            }
+          },
+          {
+            "image": "101.jpg",
+            "detections": 1,
+            "classes": {
+              "chicken": 1
+            }
+          },
+          {
+            "image": "110.jpg",
+            "detections": 1,
+            "classes": {
+              "pig": 1
+            }
+          },
+          {
+            "image": "118.jpg",
+            "detections": 1,
+            "classes": {
+              "cow": 1
+            }
+          },
+          {
+            "image": "131.jpg",
+            "detections": 1,
+            "classes": {
+              "pig": 1
+            }
+          },
+          {
+            "image": "132.jpg",
+            "detections": 1,
+            "classes": {
+              "pig": 1
+            }
+          },
+          {
+            "image": "134.jpg",
+            "detections": 1,
+            "classes": {
+              "pig": 1
+            }
+          },
+          {
+            "image": "141.jpg",
+            "detections": 1,
+            "classes": {
+              "cow": 1
+            }
+          },
+          {
+            "image": "144.jpg",
+            "detections": 1,
+            "classes": {
+              "pig": 1
+            }
+          },
+          {
+            "image": "147.jpg",
+            "detections": 2,
+            "classes": {
+              "pig": 2
+            }
+          },
+          {
+            "image": "149.jpg",
+            "detections": 2,
+            "classes": {
+              "pig": 2
+            }
+          },
+          {
+            "image": "154.jpg",
+            "detections": 3,
+            "classes": {
+              "cow": 3
+            }
+          },
+          {
+            "image": "160.jpg",
+            "detections": 1,
+            "classes": {
+              "cow": 1
+            }
+          },
+          {
+            "image": "162.jpg",
+            "detections": 2,
+            "classes": {
+              "cow": 2
+            }
+          },
+          {
+            "image": "165.jpg",
+            "detections": 1,
+            "classes": {
+              "cow": 1
+            }
+          },
+          {
+            "image": "171.jpg",
+            "detections": 1,
+            "classes": {
+              "horse": 1
+            }
+          },
+          {
+            "image": "174.jpg",
+            "detections": 2,
+            "classes": {
+              "cow": 2
+            }
+          },
+          {
+            "image": "177.jpg",
+            "detections": 1,
+            "classes": {
+              "cow": 1
+            }
+          },
+          {
+            "image": "178.jpg",
+            "detections": 1,
+            "classes": {
+              "horse": 1
+            }
+          },
+          {
+            "image": "193.jpg",
+            "detections": 1,
+            "classes": {
+              "cow": 1
+            }
+          },
+          {
+            "image": "202.jpg",
+            "detections": 2,
+            "classes": {
+              "cow": 1,
+              "horse": 1
+            }
+          },
+          {
+            "image": "206.jpg",
+            "detections": 1,
+            "classes": {
+              "horse": 1
+            }
+          },
+          {
+            "image": "222.jpg",
+            "detections": 1,
+            "classes": {
+              "horse": 1
+            }
+          },
+          {
+            "image": "223.jpg",
+            "detections": 2,
+            "classes": {
+              "cow": 1,
+              "horse": 1
+            }
+          },
+          {
+            "image": "225.jpg",
+            "detections": 2,
+            "classes": {
+              "cow": 2
+            }
+          },
+          {
+            "image": "228.jpg",
+            "detections": 1,
+            "classes": {
+              "horse": 1
+            }
+          },
+          {
+            "image": "231.jpg",
+            "detections": 1,
+            "classes": {
+              "cow": 1
+            }
+          },
+          {
+            "image": "232.jpg",
+            "detections": 1,
+            "classes": {
+              "horse": 1
+            }
+          },
+          {
+            "image": "234.jpg",
+            "detections": 1,
+            "classes": {
+              "cow": 1
+            }
+          },
+          {
+            "image": "243.jpg",
+            "detections": 2,
+            "classes": {
+              "horse": 2
+            }
+          },
+          {
+            "image": "249.jpg",
+            "detections": 3,
+            "classes": {
+              "cow": 2,
+              "horse": 1
+            }
+          }
+        ],
+        "contact_sheet": "/home/yang/Yuoek/Yolo/deliverables/model_tests/yolo5_contact_sheet.jpg"
+      }
+    }
+  ]
+}

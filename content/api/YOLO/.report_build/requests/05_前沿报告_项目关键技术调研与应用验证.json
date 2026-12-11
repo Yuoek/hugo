@@ -1,0 +1,138 @@
+{
+  "mode": "draft",
+  "document_type": "course_report",
+  "metadata": {
+    "author": "课程实训项目组",
+    "institution": "课程实训报告",
+    "course": "智能监测软件系统设计与实现",
+    "date": "2026年12月",
+    "title": "项目关键技术调研与应用验证"
+  },
+  "requirements": {
+    "citation_style": "GB/T 7714-2015 numeric",
+    "include_toc": true,
+    "cover_choice": "generic",
+    "external_template": null,
+    "conflict_resolution": null,
+    "required_metadata": []
+  },
+  "content": {
+    "markdown": "# 调研问题与方法\n\n本报告围绕三个问题展开：轻量目标检测模型如何在本项目的五类动物数据上选择；视频和传感数据如何以低耦合方式接入；工程原型如何在可复现、可部署和可治理之间取得平衡。调研以官方文档、项目源代码、训练日志和本地数据统计为依据。官方性能用于解释技术能力和边界，本地 50 张验证集结果用于检验可用性，两者不混为同一实验结论。\n\n# YOLO 技术路线调研\n\n## YOLO26\n\nYOLO26 的官方设计重点包括原生端到端推理、可选无 NMS 的一对一检测头、移除 DFL 的轻量回归头、渐进损失、STAL 小目标标签分配和 MuSGD 优化器[@yolo26]。官方 CoCO 表给出 YOLO26n 在 640 输入下的 40.9 mAP50-95，NMS-free 为 40.1；T4 TensorRT 10 为 1.7 ms，参数约 2.4 M。官方也明确默认一对多检测头通常精度更高、需要 NMS，而 NMS-free 头更适合简化部署。\n\n对本项目的启示是：YOLO26 的无 NMS 路径有部署价值，但本地实验必须明确使用的是默认头还是 nms=False。当前训练日志未显示对 e2e 与默认头进行分别验证，因此不能把官方 NMS-free 速度直接映射到本地结果。本地 YOLO26n 融合后 2,375,811 参数、5.3 GFLOPs，mAP50-95 为 0.304；这反映小数据集和当前配置下的实际表现。\n\n## YOLOv8\n\nYOLOv8 官方强调改进的主干与颈部、anchor-free 分离式检测头和精度—速度折衷，并提供检测、分割、分类、姿态与旋转框等任务模型[@yolov8]。官方对 640 输入的 YOLOv8n 给出 37.3 mAP50-95、CPU ONNX 80.4 ms、A100 TensorRT 0.99 ms、3.2 M 参数和 8.7 GFLOPs，但该数据是 COCO 口径，不能与本地五类数据直接比较。\n\n本项目 YOLOv8n 在融合后为 3,006,623 参数、8.1 GFLOPs，取得最高 mAP50-95 0.332 和最高 mAP50 0.654。由于验证集仅 64 个实例，这与 YOLOv5n 的 0.329 差距很小，当前证据支持“YOLOv8n 略优”，不支持“显著优于”。\n\n## YOLOv5\n\nYOLOv5 形成较早，但仍有成熟的训练、验证、导出和部署文档生态[@yolov5]。本项目 YOLOv5n 的参数和 FLOPs 介于另外两者之间，取得最高精确率 0.678 和最高召回率 0.634，mAP50-95 0.329。它能以更成熟、更容易获得的工程资料支持复现，适合作为稳定基线。\n\n## 三模型本地验证\n\n| 模型 | 参数（融合后） | GFLOPs | mAP50 | mAP50-95 | Box(P) | Box(R) |\n|---|---:|---:|---:|---:|---:|---:|\n| YOLO26n | 2,375,811 | 5.3 | 0.615 | 0.304 | 0.555 | 0.546 |\n| YOLOv8n | 3,006,623 | 8.1 | 0.654 | 0.332 | 0.664 | 0.551 |\n| YOLOv5n | 2,503,919 | 7.1 | 0.636 | 0.329 | 0.678 | 0.634 |\n\n{{figure:validation_curves}}\n\n本地排序说明：在样本量较小且数据存在已知缺陷时，架构代际不能决定最终选型。若生产目标以漏检成本为主，可优先考虑 YOLOv5n 并继续提高召回；若以综合 mAP 和较新的训练生态为主，可优先选择 YOLOv8n；若目标是端侧低后处理开销，应单独验证 YOLO26 的 NMS-free 导出链路和精度损失。\n\n# 视频接入技术\n\nOpenCV 的 VideoCapture 可读取摄像头、视频文件和流地址，并通过属性控制与后端选择适配不同输入[@opencv]。本项目使用 FFMPEG 后端打开 RTSP，设置 TCP 传输、缓冲区和读取超时，再用后台线程维护最新帧。这个组合适合低延迟预览，但“只保留最新帧”会牺牲完整帧序列。\n\n应用验证结论是：接口设计满足实时预览和重连需求；未验证真实网络抖动、编码器兼容和长期句柄泄漏。上线前应增加有界帧队列、端到端延迟指标和重连退避策略。\n\n# 环境数据接入技术\n\nMQTT 是面向物联网的轻量发布/订阅协议，使用较小代码占用和网络带宽连接远程设备[@mqtt]。本项目采用主题 poultry/sensor，能够把设备发布与后端订阅解耦。MQTT 连接失败时服务仍允许模拟器运行，便于无硬件环境开展接口测试。\n\nFastAPI 基于标准类型提示和 OpenAPI，可自动生成交互式接口文档[@fastapi]。本项目通过 /api/sensor/latest、/api/sensor/history 和模拟器启停接口快速形成可测试契约。当前服务缺少依赖锁定和鉴权，部署时必须限制到内网并增加认证。\n\n# 应用验证设计\n\n## 验证假设\n\nH1：三模型能在统一数据与参数下完成 100 轮训练并产出可比较指标。H2：视频采集模块支持三种输入并暴露连接、FPS、丢帧和重连状态。H3：环境接口能产生、查询并导出结构化数据。H4：数据与模块已经达到一键运行状态。\n\n## 验证结果\n\n| 假设 | 证据 | 判定 | 解释 |\n|---|---|---|---|\n| H1 | 三组 args.yaml、100 行 results.csv、完整验证日志 | 成立 | 模型比较可复现 |\n| H2 | 代码具备 RTSP/USB/文件分支、重连和状态对象 | 部分成立 | 静态具备，未做真实断网测试 |\n| H3 | 26 条 CSV、历史接口代码、字段统计 | 部分成立 | 模拟链路成立，服务需安装依赖后运行 |\n| H4 | 主入口、数据库写入、检测器联动 | 不成立 | 当前仍是模块级原型 |\n\n{{figure:system_architecture}}\n\n# 技术成熟度与风险\n\n模型层成熟度较高：训练框架、导出格式和可视化工具齐全；数据层成熟度中等：标注和划分已有，但存在格式缺陷；接入层成熟度中等：MQTT、HTTP 和视频代码具备，但依赖与统一入口缺失；治理层成熟度较低：无鉴权、无留存策略、无现场阈值验证。\n\n主要风险包括：验证集过小导致排序不稳定；不同官方硬件口径不可直接比较；RTSP 编码和网络差异导致部署延迟变化；NH3、CO2 和光照单位未固定；模拟数据被误当成现场数据；数据库与服务分离导致数据丢失。对应措施是扩充数据、固定数据版本、记录端到端基准、明确单位与标定、使用真实录制样本和统一仓储层。\n\n# 结论与选型建议\n\n官方文档显示 YOLO26 在端到端和 NMS-free 部署上有明确技术进展，YOLOv8 在通用精度—速度折衷上成熟，YOLOv5 仍可作为稳定基线。本地实验的综合 mAP 最高的是 YOLOv8n，召回率最高的是 YOLOv5n，YOLO26n 在当前小数据集上未体现优势。建议最终系统先以 YOLOv8n 作为精度基线、以 YOLOv5n 作为召回基线，完成数据修复和三次重复实验；随后对 YOLO26 默认头与 NMS-free 头做同机导出延迟测试，再把选型写入部署配置。\n\n在系统层，MQTT、FastAPI 和 OpenCV 的组合足以支撑课程原型，但必须补齐依赖锁定、统一入口、数据库写入、鉴权和监控。技术选择的评价标准应从“最新模型”转向“在本任务、本硬件和本风险约束下可验证的有效性”。\n",
+    "source_docx": null,
+    "abstract_cn": "",
+    "keywords_cn": [],
+    "abstract_en": "",
+    "keywords_en": []
+  },
+  "citations": [
+    {
+      "id": "iso14040",
+      "type": "web",
+      "authors": [
+        "International Organization for Standardization"
+      ],
+      "title": "ISO 14040:2006 Environmental management — Life cycle assessment — Principles and framework",
+      "year": "2006",
+      "accessed": "2026-12-09",
+      "url": "https://www.iso.org/standard/37456.html"
+    },
+    {
+      "id": "ghgprotocol",
+      "type": "web",
+      "authors": [
+        "World Resources Institute",
+        "World Business Council for Sustainable Development"
+      ],
+      "title": "The Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard, Revised Edition",
+      "year": "2004",
+      "accessed": "2026-12-09",
+      "url": "https://ghgprotocol.org/corporate-standard"
+    },
+    {
+      "id": "yolo26",
+      "type": "web",
+      "authors": [
+        "Ultralytics"
+      ],
+      "title": "Ultralytics YOLO26",
+      "year": "2026",
+      "accessed": "2026-12-09",
+      "url": "https://docs.ultralytics.com/models/yolo26/"
+    },
+    {
+      "id": "yolov8",
+      "type": "web",
+      "authors": [
+        "Ultralytics"
+      ],
+      "title": "Explore Ultralytics YOLOv8",
+      "year": "2023",
+      "accessed": "2026-12-09",
+      "url": "https://docs.ultralytics.com/models/yolov8/"
+    },
+    {
+      "id": "yolov5",
+      "type": "web",
+      "authors": [
+        "Ultralytics"
+      ],
+      "title": "Ultralytics YOLOv5",
+      "year": "2020",
+      "accessed": "2026-12-09",
+      "url": "https://docs.ultralytics.com/models/yolov5/"
+    },
+    {
+      "id": "opencv",
+      "type": "web",
+      "authors": [
+        "OpenCV"
+      ],
+      "title": "OpenCV: cv::VideoCapture Class Reference",
+      "year": "2025",
+      "accessed": "2026-12-09",
+      "url": "https://docs.opencv.org/4.12.0/d8/dfe/classcv_1_1VideoCapture.html"
+    },
+    {
+      "id": "mqtt",
+      "type": "web",
+      "authors": [
+        "Andrew Banks",
+        "Ed Briggs",
+        "Ken Borgendale",
+        "Rahul Gupta"
+      ],
+      "title": "MQTT Version 5.0",
+      "year": "2019",
+      "accessed": "2026-12-09",
+      "url": "https://docs.oasis-open.org/mqtt/mqtt/v5.0/os/mqtt-v5.0-os.html"
+    },
+    {
+      "id": "fastapi",
+      "type": "web",
+      "authors": [
+        "Sebastián Ramírez"
+      ],
+      "title": "FastAPI",
+      "year": "2026",
+      "accessed": "2026-12-09",
+      "url": "https://fastapi.tiangolo.com/"
+    }
+  ],
+  "assets": [
+    {
+      "id": "validation_curves",
+      "kind": "figure",
+      "path": "/data/data/com.termux/files/home/Sophiw/YOLO/report_assets/validation_curves.png",
+      "caption": "验证集 mAP50-95 随训练轮次变化",
+      "width_mm": 142
+    },
+    {
+      "id": "system_architecture",
+      "kind": "figure",
+      "path": "/data/data/com.termux/files/home/Sophiw/YOLO/report_assets/system_architecture.png",
+      "caption": "家禽棚智能监测原型系统架构",
+      "width_mm": 142
+    }
+  ],
+  "output_name": "05_前沿报告_项目关键技术调研与应用验证.docx"
+}
