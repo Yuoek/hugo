@@ -1,5 +1,0 @@
-chicken
-duck
-pig
-cow
-horse

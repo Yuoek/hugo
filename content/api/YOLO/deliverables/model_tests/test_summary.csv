@@ -1,4 +1,0 @@
-﻿model,exported_weight,size_mb,precision,recall,mAP50,mAP50-95,predicted_images,detections_conf_0.25,load_seconds
-yolo26,yolo26Exp.pt,5.147,0.549955,0.547210,0.608458,0.301631,50,56,0.024735
-yolo8,yolo8Exp.pt,5.968,0.650401,0.572748,0.657110,0.333279,50,63,0.053495
-yolo5,yolo5Exp.pt,5.035,0.679389,0.633297,0.633414,0.329037,50,64,0.014138

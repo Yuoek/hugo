@@ -1,9 +1,0 @@
-path: F:/yolo_label_project/detect_datasets
-train: images/train
-val: images/val
-names:
-  0: chicken
-  1: duck
-  2: pig
-  3: cow
-  4: horse
